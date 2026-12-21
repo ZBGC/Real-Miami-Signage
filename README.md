@@ -6,6 +6,7 @@ Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map & HUD place names)*
 - **Real-Miami-Signage** *(this repo — 36 original 3D exterior signage `.dgtex` overrides)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(in-game phone rebrand & icons: RydeMe → Uber, BuckMe → Cash App, WhatUp → WhatsApp, Snapmatic → Instagram, WAiNK → ChatGPT)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free real vehicle & firearm brands)*
 
 ![Real Miami Signage v1.1.0 Preview](docs/preview_v110.png)
 
@@ -56,7 +57,7 @@ Everything installs into `mods\textures\real-miami\` in **6 modular subfolders**
 | `hard_rock_stadium_columns.dgtex` | Fleeca Field / AFF / Manatees Columns (`sn_25_stadium_column_signs`) | **Hard Rock Stadium / Miami Dolphins / NFL / Chase Club Lounge** (1024×1024) | `ttdb_maps_3_7.ttpf` · `0xA533A59E527B7E8B` |
 | `hard_rock_stadium_directory.dgtex` | Fleeca Field Directory & Map (`sn_25_stadium_column_signs`) | **Hard Rock Stadium Directory & Map** (1024×1024) | `ttdb_maps_3_7.ttpf` · `0xC5713C990056E98B` |
 | `portmiami_main_sign.dgtex` | Port Vice City Entrance Sign (`po_01c_portmain_sign_01_cln`) | **PortMiami Operations & Cruise Signage** (1024×512) | `ttdb_maps_5_7.ttpf` · `0xF57BAE436A04A905` |
-| `aventura_mall_sign.dgtex` | Evergreen Mall of Waning Sands (`prefab_am_sign_rest_evrgnmall_01a`) | **Aventura Mall — Miami** (512×256) | `ttdb_props_0_3.ttpf` · `0x1B9617D9EC61B920` |
+| `sawgrass_mills_sign.dgtex` | Evergreen Mall of Waning Sands (`prefab_am_sign_rest_evrgnmall_01a`) | **Sawgrass Mills — Sunrise, Florida** (512×256) | `ttdb_props_0_3.ttpf` · `0x1B9617D9EC61B920` |
 | `everglades_welcome_sign.dgtex` | Grassrivers Welcome Center (`prefab_am_sign_rest_grsrvrcntr_01a`) | **Everglades Welcome Center** (512×256) | `ttdb_props_3_3.ttpf` · `0xC13071359D9CAF5F` |
 | `fpl_substation_sign.dgtex` | LPL Downtown Substation (`dn_32_lpl_substation_sign`) | **FPL — Florida Power & Light Downtown Substation** (1024×1024) | `ttdb_maps_5_7.ttpf` · `0x5FEE55FA63EC3C4D` |
 | `fpl_power_plant_signs.dgtex` | LPL Nuclear Plant Security Notices (`ma_sps_06_pv_sign_04`) | **FPL Turkey Point Security Zone Notices** (1024×1024) | `ttdb_maps_0_7.ttpf` · `0xF3956E87B27C5D38` |

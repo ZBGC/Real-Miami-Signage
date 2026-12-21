@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signage v1.1.0 into: $target"
+Write-Host "Installing Real Miami Signage v1.1.1 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null

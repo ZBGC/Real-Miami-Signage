@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.1.1] - 2026-12-21
+- Corrected `prefab_am_sign_rest_evrgnmall_01a` (`0x1B9617D9EC61B920`): replaced `aventura_mall_sign.dgtex` with **`sawgrass_mills_sign.dgtex`** (**Sawgrass Mills — Sunrise, Florida**) to accurately match Evergreen Mall of Waning Sands in Broward County.
+
 ## [1.1.0] - 2026-12-21
 - **Major South Florida Signage Expansion (+22 new `.dgtex` overrides, 36 total)** across **6 modular subfolders**:
   - **`chains/` (+10 new — 13 total):**
