@@ -1,4 +1,6 @@
-# Real Miami Signage (VISE `.dgtex` Pack)
+# Real Miami Signs (VISE `.dgtex` Pack)
+
+![Real Miami Signs Banner](docs/banner.jpg)
 
 **Non-destructive 3D world signage, MIA airport boards, PortMiami, Pollo Tropical, Publix, 7-Eleven, Starbucks, Chevron, Shell, FPL, Miami Police, arena wrap, stadium, nightlife, and ATM texture overrides for GTA VI (1.0.2.1) using VISE 0.9.5's `vise-textures.asi`.**
 
