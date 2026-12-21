@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.0.1] - 2026-12-21
+- Updated `Install.ps1` to automatically create a zero-byte NTFS junction `<runner>\data\ttdb -> <game>\data\ttdb` on VODKA setups where `vodka.exe` lives in `%LOCALAPPDATA%\VODKA` instead of next to the game folder. Fixes `vise-textures.asi` staying in standby (`game folder was not found beside the executable or the runner`).
+
 ## [1.0.0] - 2026-12-21
 - Initial release for GTA VI 1.0.2.1 + VISE 0.9.5+ (`vise-textures.asi`).
 - 14 original, non-destructive DGTX v2 (`.dgtex`) runtime texture overrides across 4 modular categories:

@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signage v1.0.0 into: $target"
+Write-Host "Installing Real Miami Signage v1.0.1 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null
@@ -47,6 +47,30 @@ foreach ($f in $files) {
     Copy-Item -LiteralPath $f.FullName -Destination $dest -Force
 }
 
+# Ensure vise-textures.asi can find data\ttdb on VODKA setups where vodka.exe is outside the game folder
+$runnerTtdb = Join-Path $target 'data\ttdb'
+$siblingTtdb = Join-Path (Split-Path -Parent $target) 'game\data\ttdb'
+if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath $siblingTtdb)) {
+    $gameDir = $null
+    $vodkaCfg = Join-Path $env:APPDATA 'app.skuza.vodka\launcher-config.json'
+    if (Test-Path -LiteralPath $vodkaCfg) {
+        try {
+            $gameDir = (Get-Content -LiteralPath $vodkaCfg -Raw | ConvertFrom-Json).paths.gameDir
+        } catch {}
+    }
+    if (-not $gameDir -or -not (Test-Path -LiteralPath (Join-Path $gameDir 'data\ttdb'))) {
+        $gameDir = Read-Host 'Enter your GTA VI game folder (the folder containing data\ttdb) so vise-textures.asi can hook it'
+    }
+    $gameTtdb = Join-Path $gameDir 'data\ttdb'
+    if (Test-Path -LiteralPath $gameTtdb) {
+        New-Item -ItemType Directory -Force -Path (Join-Path $target 'data') | Out-Null
+        New-Item -ItemType Junction -Path $runnerTtdb -Target $gameTtdb | Out-Null
+        Write-Host "Linked $runnerTtdb -> $gameTtdb (zero-byte junction for vise-textures.asi)" -ForegroundColor Cyan
+    } else {
+        Write-Host "WARNING: Could not find data\ttdb in '$gameDir'. vise-textures.asi will stay in standby until <runner>\data\ttdb exists." -ForegroundColor Yellow
+    }
+}
+
 Write-Host "Installed $($files.Count) .dgtex texture override(s) into $dstDir" -ForegroundColor Green
 Write-Host 'Tip: You can delete any subfolder (landmarks, nightlife, chains, banks) to disable that category.' -ForegroundColor Cyan
-Write-Host 'Start GTA VI and check vise.log for vise-textures applying real-miami overrides.' -ForegroundColor Green
+Write-Host 'Start GTA VI and check vise.log for "[vise-textures] applying ... pool(s) of texture changes".' -ForegroundColor Green
