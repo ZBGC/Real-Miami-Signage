@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.1.0] - 2026-12-21
+- **Major South Florida Signage Expansion (+22 new `.dgtex` overrides, 36 total)** across **6 modular subfolders**:
+  - **`chains/` (+10 new — 13 total):**
+    - **Pollo Tropical** highway rest sign & huge roadside arrow signboard (replaces *Pollo Diablo*)
+    - **7-Eleven** highway rest sign, giant roadside sign, convenience store window posters (*7-Select Fresh Roast Coffee*, *Cold Beer Imports*, *Big Bite Hot Dog*, *Open 24 Hours* + green/red/orange store fascia stripes), and *Big Gulp* / *Slurpee* / *Beer Wine Coffee* pylon panels (replaces *24/7 Supermarket* & *Big Chug*)
+    - **Publix** highway rest sign & **Publix / Pub Subs & Deli** pylon sign (replaces *Marbles*)
+    - **Starbucks Coffee** highway rest sign (replaces *Bean Machine*)
+    - **Chevron with Techron** highway rest sign (replaces *Globe Oil*)
+  - **`airport/` (NEW — 5 textures):**
+    - **MIA (Miami International Airport)** 16-airline directory boards (`Board 1` & `Board 2`) + matching **overhead road-sign white airline text atlas** (American, Delta, United, JetBlue, Spirit, Southwest, Frontier, Copa, LATAM, Avianca, British Airways, Iberia, Air France, Lufthansa, Air Canada, Emirates, Aer Lingus, ITA Airways)
+    - **Florida SunPass** prepaid toll plaque + MIA **Dolphin & Flamingo** garage emblem
+    - **Signature Aviation Miami (MIA)** executive private jet FBO terminal sign (replaces *Autograph Aviation Vice City*)
+  - **`landmarks/` (+6 new — 10 total):**
+    - **PortMiami** main port & cruise entrance signage (replaces *Port Vice City*)
+    - **Aventura Mall — Miami** highway sign (replaces *Evergreen Mall*)
+    - **Everglades Welcome Center** highway sign (replaces *Grassrivers Welcome Center*)
+    - **FPL (Florida Power & Light)** Downtown Miami Substation sign & Turkey Point Nuclear Plant security zone notices (replaces *LPL / Leonida Power and Light*)
+    - **Miami Parking Authority** downtown parking garage crest (replaces *Vice City Parking Department*)
+  - **`police/` (NEW — 1 texture):**
+    - **City of Miami Police Department (State of Florida)** official station seal (replaces *Vice City Police Dept / State of Leonida* at `ds_16_vcpd_sign`)
+- Updated `Install.ps1` and `README.md` with all 36 `.dgtex` overrides and v1.1.0 showcase preview.
+
 ## [1.0.1] - 2026-12-21
 - Updated `Install.ps1` to automatically create a zero-byte NTFS junction `<runner>\data\ttdb -> <game>\data\ttdb` on VODKA setups where `vodka.exe` lives in `%LOCALAPPDATA%\VODKA` instead of next to the game folder. Fixes `vise-textures.asi` staying in standby (`game folder was not found beside the executable or the runner`).
 
