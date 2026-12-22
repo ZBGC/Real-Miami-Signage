@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.7.0] - 2026-12-22
+- **18 Florida plates** based on the real designs, with matching surface maps so the old LEONIDA lettering no longer shows through.
+- **42 highway billboards and signs:** Nike, Publix, Morgan & Morgan, Pollo Tropical, American Airlines, Miami Heat, Hard Rock and more.
+- **60 more police and civic car decals** (121 in total): Key Largo, Broward, Collier, Naples, Homestead, Clewiston, Fort Myers, MIA, Jackson Memorial, Miami-Dade Transit and FPL.
+- **Florida's Turnpike** emblem replaces the dolphin on toll signs.
+- Fix: the 7-Eleven storefront no longer shows a second logo across the game's 24/7 letters. The rest-stop sign has its direction arrow back.
+- The installer clears old textures first, so older plates cannot override new ones.
+
+## [1.6.0] - 2026-12-22
+- 1,879 road sign models, up from 859. "Miami Airport" no longer runs into the airplane symbol, and route 397 is now 395.
+
 ## [1.5.0] - 2026-12-22
 - **Highway and street signs with real names:** 859 sign models (1,134 signs around the map), loaded from `mods\stream\real-miami-roads\`. Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center and more, plus real route numbers such as 95, 395, 195, 826, 27 and 41.
 - **Real police cars:** 61 decals for Miami, Miami-Dade, Miami Beach, Fort Lauderdale and Florida state cars.
