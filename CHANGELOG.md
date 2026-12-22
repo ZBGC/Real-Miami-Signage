@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.8.0] - 2026-12-22
+- **Pollo Tropical:** all six restaurants and the tall roadside sign, with the real logo as raised letters, and 32 matching textures.
+- **Gas stations, banks and stores:** 57 textures for Shell, Chevron, Mobil, Exxon, Wawa, 7-Eleven, Starbucks, Taco Bell, Target, Chase, Bank of America, Citibank and Wells Fargo.
+- Signs now match the names on the map: Taco Bomb is Taco Bell (was Chick-fil-A), Marbles is Target (was Publix), Lombank is Bank of America, Maze Bank is Citibank.
+- **Fix:** billboards and chain signs switched back to the game's pictures when seen from far away.
+- **Fix:** road sign names no longer run across the line between two panels or into the next name.
+- **76 more police decals:** City of Homestead, Collier, Broward, Monroe, Marion, Ocala, Clewiston, Key Largo, Naples and Fort Myers.
+- **Fix:** the E11EVEN plane banner showed a black block instead of letters.
+- The Pollo Tropical signboard uses the real logo instead of a made-up one.
+- FPL substation signs for Homestead, Marco Island and Panama City.
+
 ## [1.7.0] - 2026-12-22
 - **18 Florida plates** based on the real designs, with matching surface maps so the old LEONIDA lettering no longer shows through.
 - **42 highway billboards and signs:** Nike, Publix, Morgan & Morgan, Pollo Tropical, American Airlines, Miami Heat, Hard Rock and more.

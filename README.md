@@ -2,14 +2,27 @@
 
 ![Real Miami Signs Banner](docs/banner.jpg)
 
-**1,879 highway and street signs with real road names, 121 police and civic car decals, plus 98 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi` and `vise-vfs.asi`.**
+**1,879 highway and street signs with real road names, all six Pollo Tropical restaurants, real gas stations, banks and chain stores, 42 billboards, 197 police and civic car decals and 18 Florida plates for GTA VI. Loaded by VISE; no game file is changed.**
 
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map, logo pins and The Wharf)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo — 287 `.dgtex` overrides + 1,879 road sign models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo — 509 textures, 1,879 road sign models and 7 storefront models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(282 car and firearm names + 124 badge, ammo, jersey and streetwear textures)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(740 car and firearm names + 124 badge, ammo, jersey and streetwear textures)*
+
+## New in v1.8.0
+
+![Pollo Tropical](docs/preview_v180_pollo_tropical.png)
+![Real chains, near and far](docs/preview_v180_chains.png)
+![Road signs and police cars](docs/preview_v180_signs_police.png)
+
+- **Pollo Tropical:** all six Pollo Diablo restaurants have the real logo as raised letters on the walls and the palm on the tower. The roadside signs, drive-thru signs, menus, cups and bags match.
+- **Gas stations and stores:** Shell, Chevron, Mobil, Exxon, Wawa and 7-Eleven on pumps, canopies and price signs; Taco Bell and Target signs; Starbucks; Chase, Bank of America, Citibank and Wells Fargo on bank machines, posters and flyers. They now match the names on the map.
+- **Billboards keep their real ads from far away.** The game swaps in a smaller picture at a distance, and those still showed the game's ads.
+- **Road signs that fit:** long names such as Homestead-Everglades and Coconut Grove stay inside their own panel.
+- **76 more police decals:** City of Homestead, Collier, Broward, Monroe and Marion counties, Ocala, Clewiston, Key Largo, Naples and Fort Myers.
+- **Fix:** the E11EVEN plane banner showed a black block instead of letters.
 
 ## New in v1.7.0
 
@@ -39,9 +52,9 @@ Part of the **Real Miami Suite**:
 | Routes 97, 297, 397, 404, 628 | 95, 395, 395, 195, 826 |
 | Routes 35, 82 | 27, 41 |
 
-**Police and civic cars.** 121 decals: City of Miami, Miami-Dade, Miami Beach, Fort Lauderdale, state cars (FHP, Florida Department of Corrections) and the departments listed above.
+**Police and civic cars.** 197 decals: City of Miami, Miami-Dade, Miami Beach, Fort Lauderdale, state cars (FHP, Florida Department of Corrections) and the departments listed above.
 
-Known limits: the route numbers painted on the road surface still show the game's numbers, 7-Eleven storefronts keep the game's 24/7 letters, "State Trooper" is unchanged, and tiny text inside some badges still shows the game's wording.
+Known limits: route numbers painted on the road surface and on small roadside markers still show the game's numbers. Some stores keep the game's solid 3D letters on the wall, such as 24/7. From very far away the restaurant letters show as plain green shapes. Tiny text inside some badges still shows the game's wording.
 
 ## Earlier previews
 
@@ -59,9 +72,9 @@ Known limits: the route numbers painted on the road surface still show the game'
 
 ---
 
-## Modular Categories (287 `.dgtex` Overrides)
+## Categories (509 textures)
 
-Everything installs into `mods\textures\real-miami\` in **11 modular subfolders** — delete any subfolder you don't want!
+Everything installs into `mods\textures\real-miami\` in **13 subfolders** — delete any subfolder you don't want!
 
 ### `plates\` (39 textures: 18 plates and their surface maps)
 Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Protect Biscayne Bay, Support Law Enforcement, Miami Heat, Miami Dolphins, Miami Marlins, Inter Miami CF, University of Miami, FIU, Florida Panthers and Florida Gators. Some file names still carry the name of the plate they used to hold.
@@ -80,50 +93,47 @@ Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Prot
 - **`dunkin_iced_coffee_busstop_ad.dgtex`** (`0x8489864B939567CD`) — **Miami Runs on Dunkin' Iced Coffee**
 - **`cvs_pharmacy_busstop_ad.dgtex`** (`0x3D2C3FCA051263FE`) — **CVS Pharmacy — Open 24 Hours Drive-Thru**
 
-### `chains\` — South Florida Food, Grocery, Coffee, Pharmacy & Gas (22 textures)
-- **Flanigan's Seafood Bar & Grill** (highway rest sign & storefront sign)
-- **Pollo Tropical** (rest sign & giant turnpike arrow signboard)
-- **Publix** (rest sign & **Publix / Pub Subs & Deli** pylon)
-- **7-Eleven** (rest sign, store window posters + fascia stripes, Big Gulp & Slurpee pylon)
-- **Chick-fil-A** (rest sign & Drive-Thru storefront sign)
-- **McDonald's** (rest sign) · **Dunkin'** (rest sign) · **Starbucks Coffee** (rest sign)
-- **Walgreens 24hr Pharmacy** (rest sign) · **Uber Eats** (delivery sidewalk A-frame)
-- **Chevron with Techron** (rest sign) · **Shell** (fascia, A-frame & spinner)
+### `chains\` (27 textures), `gas-stations-and-banks\` (57), `pollo-tropical\` (32), `banks\` (6)
+- **Pollo Tropical**, **Flanigan's**, **Taco Bell**, **McDonald's**, **Dunkin'**, **Starbucks**, **Target**, **Walgreens**, **Uber Eats** and **7-Eleven** signs
+- **Shell** (Xero), **Chevron** (Globe Oil), **Mobil** (Arrow), **Exxon** (RON), **Wawa** (LTD) and **7-Eleven** (24/7) pumps, canopies and price signs
+- **Chase** (Fleeca), **Bank of America** (Lombank), **Citibank** (Maze Bank), **Wells Fargo** and **TD Bank** machines, posters and flyers
 
-### `airport\` — Miami International Airport (MIA) & Florida SunPass (5 textures)
+### `airport\` — Miami International Airport (MIA) & Florida SunPass (7 textures)
 - **MIA 16-Airline Directory Boards (1 & 2)** + matching **overhead highway airline text atlas**
 - **Florida SunPass** prepaid toll plaque + **MIA Dolphin & Flamingo** garage emblem
 - **Signature Aviation Miami (MIA)** private jet FBO terminal sign
 
-### `landmarks\` — Arenas, Stadium, PortMiami, Marina, Bayside, Raceways & FPL (18 textures)
+### `landmarks\` — Arenas, Stadium, PortMiami, Marina, Bayside, Raceways & FPL (27 textures)
 - **Kaseya Center / Miami Heat** jumbotron wrap & flag
 - **Hard Rock Stadium / Miami Dolphins / NFL** column signs & directory map
 - **PortMiami** entrance & cruise signage
 - **Miami Beach Marina** (`0xB9D788EE19331A99`) & **Bayside Marketplace** waterfront flags (`0x215899BFABA43B83`, `0xE74BF88D59D5B780`)
 - **Sawgrass Mills (Sunrise, FL)** & **Everglades Welcome Center** highway signs
 - **Homestead-Miami Speedway** & **Sebring International Raceway** signs
-- **FPL (Florida Power & Light)** Downtown Substation & Turkey Point notices
+- **FPL (Florida Power & Light)** substation signs (Downtown, Homestead, Marco Island, Panama City) & Turkey Point notices
 - **Miami Parking Authority** downtown garage crest
 
-### `police-cars\` (121 textures) · `highways\` (4 textures)
+### `police-cars\` (197 textures) · `highways\` (4 textures)
 - Door, hood, trunk and bumper lettering for the departments listed above, and the SunPass and Florida's Turnpike logos on toll road signs
+
+### Storefronts: `mods\stream\real-miami-storefronts\` (7 models)
+- The six restaurants and the tall roadside sign. Delete this folder together with `pollo-tropical\` to get the game's restaurants back.
 
 ### Road signs: `mods\stream\real-miami-roads\` (1,879 models)
 - Delete this folder to get the game's own road signs back. Needs `plugins\vise-vfs.asi`, which comes with VISE.
 
-### `police\` (18 textures) · `nightlife\` (2 textures) · `banks\` (6 textures)
+### `police\` (18 textures) · `nightlife\` (2 textures) 
 - **City of Miami Police Dept** HQ seal, **Cruiser Dashboard MDT Computer** (`0x8954C2D08F14BF12`) & tactical vest back
 - **Miami-Dade Police Dept** uniform & shoulder patch · **Miami Beach Police** patrol decal · **State of Florida LE Accreditation** seal
 - **Monroe County Sheriff** 5-point star · **Collier County Fire Rescue** · **Monroe County Fire Rescue**
 - **Jackson Memorial Hospital / Jackson Health System** ambulance & medical equipment sticker (`0xD8BDE053747C1FF1`)
 - **E11EVEN Miami — 24/7 Ultraclub** aerial plane banner & **E11EVEN Miami Valet Parking** stand (`0x0E75FB4C182DEBED`)
-- **Chase**, **Citibank**, **Wells Fargo**, **Bank of America**, **TD Bank** ATMs + **Chase Miami** branch posters
 
 ---
 
 ## Requirements & Installation
-- GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer** (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v1.7.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+- GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
+1. Close GTA VI, extract `Real-Miami-Signage-v1.8.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Restart the game after installing: road signs are read when the game starts.
 4. Double-click **`Uninstall.bat`** anytime to go back to stock. No game file is changed.

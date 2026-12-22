@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signs v1.7.0 into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v1.8.0 into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signs v1.7.0 into: $target"
+Write-Host "Installing Real Miami Signs v1.8.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 # Start clean, so nothing left by an older version overrides the new textures
@@ -57,8 +57,22 @@ New-Item -ItemType Directory -Force -Path $roadDst | Out-Null
 Copy-Item -Path (Join-Path $roadSrc '*') -Destination $roadDst -Force
 $roadCount = @(Get-ChildItem -LiteralPath $roadDst -Filter '*.zdr').Count
 Write-Host "Installed $roadCount road sign models into $roadDst" -ForegroundColor Green
+
+# Restaurant buildings with the real Pollo Tropical letters (same loader)
+$storeDst = Join-Path $target 'mods\stream\real-miami-storefronts'
+if (Test-Path -LiteralPath $storeDst) { Remove-Item -LiteralPath $storeDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $storeDst | Out-Null
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-storefronts\*') -Destination $storeDst -Force
+Write-Host "Installed $(@(Get-ChildItem -LiteralPath $storeDst -Filter '*.zdr').Count) storefront models" -ForegroundColor Green
+$viseInfo = Join-Path $target 'vise-bundle.json'
+if (Test-Path -LiteralPath $viseInfo) {
+    try {
+        $viseVersion = [version]((Get-Content -LiteralPath $viseInfo -Raw | ConvertFrom-Json).version)
+        if ($viseVersion -lt [version]'0.9.7') { Write-Host "  NOTE: your VISE is $viseVersion. Update it to 0.9.7 so the restaurant walls keep their paint colors." -ForegroundColor Yellow }
+    } catch {}
+}
 if (-not (Test-Path -LiteralPath (Join-Path $target 'plugins\vise-vfs.asi'))) {
-    Write-Host 'WARNING: plugins\vise-vfs.asi is missing, so the road signs will not show. Everything else works.' -ForegroundColor Yellow
+    Write-Host 'WARNING: plugins\vise-vfs.asi is missing, so the road signs and storefronts will not show. Everything else works.' -ForegroundColor Yellow
 }
 
 # Ensure vise-textures.asi can find data\ttdb on VODKA setups where vodka.exe is outside the game folder
@@ -86,5 +100,5 @@ if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath 
 }
 
 Write-Host "Installed $($files.Count) .dgtex texture override(s) into $dstDir" -ForegroundColor Green
-Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, airport, landmarks, police, police-cars, highways, nightlife, banks) to disable that category.' -ForegroundColor Cyan
+Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, gas-stations-and-banks, pollo-tropical, airport, landmarks, police, police-cars, highways, nightlife, banks) to disable that category.' -ForegroundColor Cyan
 Write-Host 'Start GTA VI and check vise.log for "[vise-textures] applying ... pool(s) of texture changes".' -ForegroundColor Green
