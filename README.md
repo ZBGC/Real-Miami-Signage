@@ -2,20 +2,21 @@
 
 ![Real Miami Signs Banner](docs/banner.jpg)
 
-**69 non-destructive 3D world signs, live Florida license plates, Miami-Dade Metrorail signage & route map, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, Miami Police, bus-stop ads, arena wrap, stadium, nightlife, and ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi`.**
+**88 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi`.**
 
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD & airport place names)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo — 69 original `.dgtex` overrides)*
-- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(in-game phone rebrand & icons: Uber, Cash App, WhatsApp, Instagram, ChatGPT)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free real vehicle & firearm brands)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD, airport names + 10 custom Miami map blips)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo — 88 original `.dgtex` overrides)*
+- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free car/firearm brands + 99 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys/Rolex)*
 
-![Real Miami Signs v1.2.0 Preview](docs/preview_v120.png)
+![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
 
 <details>
-<summary>View Earlier Previews (v1.1.0 South Florida Signs & v1.0.0 Arenas / Stadium / Banks)</summary>
+<summary>View Earlier Previews (v1.2.0 Florida Plates & Metrorail, v1.1.0 South Florida Signs & v1.0.0 Arenas / Stadium / Banks)</summary>
 
+![Real Miami Signs v1.2.0 Preview](docs/preview_v120.png)
 ![Real Miami Signs v1.1.0 Preview](docs/preview_v110.png)
 ![Real Miami Signs v1.0.0 Preview](docs/preview.png)
 
@@ -23,12 +24,12 @@ Part of the **Real Miami Suite**:
 
 ---
 
-## Modular Categories (69 Original `.dgtex` Overrides)
+## Modular Categories (88 Original `.dgtex` Overrides)
 
 Everything installs into `mods\textures\real-miami\` in **9 modular subfolders** — delete any subfolder you don't want!
 
-### `plates\` — Live Florida License Plates (15 textures, `512×256`)
-Replaces live vehicle plates in `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf`:
+### `plates\` — Live Florida & Georgia License Plates (18 textures)
+Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` and `ttdb_vehicles.ttpf` (including **Georgia — Peach State**, loose **Florida Sunshine State**, and loose **FHP**):
 - **`fl_standard_sunshine_state.dgtex`** (`0x0BAC40AB8CFB0C90`) — Iconic **Florida `MYFLORIDA.COM` / `SUNSHINE STATE`** (green Florida outline + twin oranges)
 - **`fl_vintage_1975.dgtex`** (`0xE97109547CD627C4`) — Vintage 1975 **Florida / Sunshine State**
 - **`fl_everglades.dgtex`** (`0x7FE297B0D6788593`) — **Florida / Save the Everglades**
@@ -43,9 +44,11 @@ Replaces live vehicle plates in `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf`:
 - **`fl_highway_patrol_fhp.dgtex`** (`0x00D21BBE68270D87`) — **Florida Highway Patrol (FHP)** black & gold plate
 - **`fl_city_gov.dgtex`** (`0xEAC10542794EFAC0`), **`fl_county_gov.dgtex`** (`0x90143E6879235528`), **`fl_state_gov.dgtex`** (`0xCAEC80D7D90D692B`) — Official yellow **Florida City / County / State** plates
 
-### `transit\` — Miami-Dade Metrorail & Metromover (2 textures, `ttdb_vehicles.ttpf`)
+### `transit\` — Complete Miami-Dade Metrorail & Metromover (4 textures, `ttdb_vehicles.ttpf`)
 - **`miami_metrorail_labels.dgtex`** (`0x2EBACBB0339119B3`, 1024×1024) — Complete **Miami-Dade Transit / Metrorail / Metromover / MIA Mover** interior signage (`305-891-3131`, `GREEN LINE`, bilingual safety signs)
 - **`miami_metrorail_route_map.dgtex`** (`0xD8E2E971857E2605`, 1024×512) — Full interior **Miami-Dade Metrorail Route Map** (*MIA Terminal, MIA Central, Coconut Grove, Brickell, Downtown, Govt. Center, Bayfront Park, Museum Park, Arsht Center, Overtown, Hard Rock Stadium*)
+- **`miami_metrorail_easy_card_posters.dgtex`** (`0xBD750BB5B6E7AFA5`, 512×1024) — **Miami-Dade Transit / EASY Card / GO Miami-Dade** interior train posters
+- **`miami_metrorail_ad_strip.dgtex`** (`0x9330C2F327812322`, 1024×1024) — Overhead rail car route strip & **Miami Heat / Miami Dolphins / Flanigan's / Publix** transit ads
 
 ### `billboards\` — Miami Street Bus-Stop Ad Posters (6 textures)
 - **`miami_heat_busstop_ad.dgtex`** (`0xEAC5D470FB270FB2`) — **Miami Heat — Live at Kaseya Center**
@@ -70,25 +73,29 @@ Replaces live vehicle plates in `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf`:
 - **Florida SunPass** prepaid toll plaque + **MIA Dolphin & Flamingo** garage emblem
 - **Signature Aviation Miami (MIA)** private jet FBO terminal sign
 
-### `landmarks\` — Arenas, Stadium, PortMiami, Raceways, FPL & Destinations (12 textures)
+### `landmarks\` — Arenas, Stadium, PortMiami, Marina, Bayside, Raceways & FPL (15 textures)
 - **Kaseya Center / Miami Heat** jumbotron wrap & flag
 - **Hard Rock Stadium / Miami Dolphins / NFL** column signs & directory map
 - **PortMiami** entrance & cruise signage
+- **Miami Beach Marina** (`0xB9D788EE19331A99`) & **Bayside Marketplace** waterfront flags (`0x215899BFABA43B83`, `0xE74BF88D59D5B780`)
 - **Sawgrass Mills (Sunrise, FL)** & **Everglades Welcome Center** highway signs
 - **Homestead-Miami Speedway** & **Sebring International Raceway** signs
 - **FPL (Florida Power & Light)** Downtown Substation & Turkey Point notices
 - **Miami Parking Authority** downtown garage crest
 
-### `police\` (1 texture) · `nightlife\` (1 texture) · `banks\` (6 textures)
-- **City of Miami Police Department (State of Florida)** official HQ seal
-- **E11EVEN Miami — 24/7 Ultraclub** aerial plane banner
+### `police\` (11 textures) · `nightlife\` (2 textures) · `banks\` (6 textures)
+- **City of Miami Police Dept** HQ seal, **Cruiser Dashboard MDT Computer** (`0x8954C2D08F14BF12`) & tactical vest back
+- **Miami-Dade Police Dept** uniform & shoulder patch · **Miami Beach Police** patrol decal · **State of Florida LE Accreditation** seal
+- **Monroe County Sheriff** 5-point star · **Collier County Fire Rescue** · **Monroe County Fire Rescue**
+- **Jackson Memorial Hospital / Jackson Health System** ambulance & medical equipment sticker (`0xD8BDE053747C1FF1`)
+- **E11EVEN Miami — 24/7 Ultraclub** aerial plane banner & **E11EVEN Miami Valet Parking** stand (`0x0E75FB4C182DEBED`)
 - **Chase**, **Citibank**, **Wells Fargo**, **Bank of America**, **TD Bank** ATMs + **Chase Miami** branch posters
 
 ---
 
 ## Requirements & Installation
 - GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer** (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v1.2.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+1. Close GTA VI, extract `Real-Miami-Signage-v1.3.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Double-click **`Uninstall.bat`** anytime to revert 100% to stock.
 

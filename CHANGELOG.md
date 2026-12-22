@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.3.0] - 2026-12-21
+- **Mega Police/EMS, Complete Metrorail, Waterfront & Loose Plates Expansion (+19 new `.dgtex` overrides — 88 total!):**
+  - **`police/` (+10 new — 11 total):**
+    - **City of Miami Police Dept Cruiser Dashboard MDT Computer** (`0x8954C2D08F14BF12`) & **Tactical Vest Back** (`0x06B9F6AE7686CC14`)
+    - **Jackson Memorial Hospital / Jackson Health System** Ambulance & Medical Equipment Sticker (`0xD8BDE053747C1FF1`)
+    - **Miami-Dade Police Dept** Uniform (`0x0C81208BA7D1264F`) & Shoulder Patch (`0x34011BF98D857671`)
+    - **Miami Beach Police** Patrol Vehicle Decal (`0x08C59EB338B6A18B`) & **State of Florida LE Accreditation** Seal (`0x020CA61BAD5B216B`)
+    - **Monroe County Sheriff** 5-Point Star (`0xABB1929FB17224DC`)
+    - **Collier County Fire Rescue** (`0x0AAD9E9216F3E02C`) & **Monroe County Fire Rescue** (`0xB2615251AC99E67F`)
+  - **`transit/` (+2 new — 4 total, 100% of Metrorail interior):**
+    - **Miami-Dade Transit / EASY Card / GO Miami-Dade** interior train posters (`0xBD750BB5B6E7AFA5`)
+    - **Miami-Dade Metrorail Route Strip & Miami Heat / Dolphins / Flanigan's / Publix** overhead ad strip (`0x9330C2F327812322`)
+  - **`landmarks/` (+3 new — 15 total):**
+    - **Miami Beach Marina** (`0xB9D788EE19331A99`, replacing Ocean Beach Marina)
+    - **Bayside Marketplace** teal & sunset-pink waterfront flags (`0x215899BFABA43B83`, `0xE74BF88D59D5B780`)
+  - **`nightlife/` (+1 new — 2 total):** **E11EVEN Miami — 24/7 Ultraclub Valet Parking** stand (`0x0E75FB4C182DEBED`)
+  - **`plates/` (+3 new — 18 total):** **Georgia — Peach State** (`0x05957C24D80D5C46`), loose **Florida Standard** (`0x0BAC40AB8CFB0C90`), and loose **Florida Highway Patrol** (`0x00D21BBE68270D87`).
+
 ## [1.2.0] - 2026-12-21
 - **Massive Florida Plates, Metrorail, Storefronts & Bus-Stop Billboards Expansion (+33 new `.dgtex` overrides — 69 total!)** across **9 modular subfolders**:
   - **`plates/` (NEW — 15 live Florida license plates):** Standard **Florida `MYFLORIDA.COM` / `SUNSHINE STATE`** (green peninsula + twin oranges), Vintage 1975 Florida, Save the Everglades, Miami Beach Endless Summer, Classic Green Florida, **Miami Heat**, **Miami Dolphins**, **Miami Marlins**, **University of Miami**, **Inter Miami CF**, **Miami Law Enforcement**, **Florida Highway Patrol (FHP)** black & gold, plus **Florida City / County / State** official government plates.
