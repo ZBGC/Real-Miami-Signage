@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0] - 2026-12-22
+- **Highway and street signs with real names:** 859 sign models (1,134 signs around the map), loaded from `mods\stream\real-miami-roads\`. Miami, Fort Lauderdale, Homestead, Naples, Ocala, PortMiami, Kaseya Center and more, plus real route numbers such as 95, 395, 195, 826, 27 and 41.
+- **Real police cars:** 61 decals for Miami, Miami-Dade, Miami Beach, Fort Lauderdale and Florida state cars.
+- **SunPass** logo on toll road signs.
+- The installer and uninstaller handle the new road sign folder.
+- README: corrected texture counts and the license note.
+
 ## [1.4.0] - 2026-12-22
 - **Wave 2 Law Enforcement, Official Seals, Florida Plates, Fuel Tankers & Real SunPass (`98` Total Native `.dgtex` Overrides!):**
   - **5 New Official Law Enforcement Overrides (`police\`):** **Monroe County Sheriff's Office** 5-point patrol car door star (with official Great Seal of Florida), **Fort Lauderdale Police Dept (FLPD)** uniform & dual shoulder patches (official Fort Lauderdale seal), **Broward County Sheriff's Office** official star shield, **City of Clewiston / Hendry County Police** shoulder patch (official Florida seal), and **City of Miami Police Dept** bumper sticker.

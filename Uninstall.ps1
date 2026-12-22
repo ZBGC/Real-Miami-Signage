@@ -32,9 +32,11 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder.' }
 }
 
-$dstDir = Join-Path $target 'mods\textures\real-miami'
-if (Test-Path -LiteralPath $dstDir) {
-    Remove-Item -LiteralPath $dstDir -Recurse -Force
-    Write-Host "Removed $dstDir"
+foreach ($rel in @('mods\textures\real-miami', 'mods\stream\real-miami-roads')) {
+    $dstDir = Join-Path $target $rel
+    if (Test-Path -LiteralPath $dstDir) {
+        Remove-Item -LiteralPath $dstDir -Recurse -Force
+        Write-Host "Removed $dstDir"
+    }
 }
 Write-Host 'Real Miami Signage uninstalled cleanly.' -ForegroundColor Green

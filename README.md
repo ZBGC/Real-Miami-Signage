@@ -2,15 +2,39 @@
 
 ![Real Miami Signs Banner](docs/banner.jpg)
 
-**88 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi`.**
+**859 highway and street signs with real road names, 61 real police car decals, plus 98 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi`.**
 
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD, airport names + 10 custom Miami map blips)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo — 88 original `.dgtex` overrides)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo — 161 `.dgtex` overrides + 859 road sign models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
-- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free car/firearm brands + 99 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys/Rolex)*
+- [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free car/firearm brands + 109 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys/Rolex)*
 
+## New in v1.5.0
+
+![Real highway signs, before and after](docs/preview_v150_highways.png)
+![Real police car lettering, before and after](docs/preview_v150_police.png)
+
+**Highway and street signs.** 859 sign models, used 1,134 times around the map, now carry real names and route numbers:
+
+| Game | Real |
+|---|---|
+| Vice City, Port VC, VCI Airport | Miami, PortMiami, Miami Airport |
+| Waning Sands, Hamlet, Capri | Fort Lauderdale, Homestead, Naples |
+| Belville, Ambrosia, Port Gellhorn | Ocala, Clewiston, Panama City |
+| Lake Leonida, Leonida Keys | Lake Okeechobee, Florida Keys |
+| Sahara Arena, Fleeca Field | Kaseya Center, Hard Rock Stadium |
+| Routes 97, 297, 404, 628 | 95, 395, 195, 826 |
+| Routes 35, 82 | 27, 41 |
+
+**Police cars.** 61 decals: City of Miami, Miami-Dade, Miami Beach, Fort Lauderdale, and state cars (FHP, Florida Department of Corrections).
+
+Known limits: other departments' cars keep their game names, "State Trooper" is unchanged, and the tiny text inside some badges still shows the game's wording.
+
+## Earlier previews
+
+![Real Miami Signs v1.4.0 Preview](docs/preview_v140.png)
 ![Real Miami Signs v1.3.0 Preview](docs/preview_v130.png)
 
 <details>
@@ -24,11 +48,11 @@ Part of the **Real Miami Suite**:
 
 ---
 
-## Modular Categories (88 Original `.dgtex` Overrides)
+## Modular Categories (161 `.dgtex` Overrides)
 
-Everything installs into `mods\textures\real-miami\` in **9 modular subfolders** — delete any subfolder you don't want!
+Everything installs into `mods\textures\real-miami\` in **11 modular subfolders** — delete any subfolder you don't want!
 
-### `plates\` — Live Florida & Georgia License Plates (18 textures)
+### `plates\` — Live Florida & Georgia License Plates (20 textures)
 Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` and `ttdb_vehicles.ttpf` (including **Georgia — Peach State**, loose **Florida Sunshine State**, and loose **FHP**):
 - **`fl_standard_sunshine_state.dgtex`** (`0x0BAC40AB8CFB0C90`) — Iconic **Florida `MYFLORIDA.COM` / `SUNSHINE STATE`** (green Florida outline + twin oranges)
 - **`fl_vintage_1975.dgtex`** (`0xE97109547CD627C4`) — Vintage 1975 **Florida / Sunshine State**
@@ -58,7 +82,7 @@ Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` 
 - **`dunkin_iced_coffee_busstop_ad.dgtex`** (`0x8489864B939567CD`) — **Miami Runs on Dunkin' Iced Coffee**
 - **`cvs_pharmacy_busstop_ad.dgtex`** (`0x3D2C3FCA051263FE`) — **CVS Pharmacy — Open 24 Hours Drive-Thru**
 
-### `chains\` — South Florida Food, Grocery, Coffee, Pharmacy & Gas (21 textures)
+### `chains\` — South Florida Food, Grocery, Coffee, Pharmacy & Gas (23 textures)
 - **Flanigan's Seafood Bar & Grill** (highway rest sign & storefront sign)
 - **Pollo Tropical** (rest sign & giant turnpike arrow signboard)
 - **Publix** (rest sign & **Publix / Pub Subs & Deli** pylon)
@@ -73,7 +97,7 @@ Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` 
 - **Florida SunPass** prepaid toll plaque + **MIA Dolphin & Flamingo** garage emblem
 - **Signature Aviation Miami (MIA)** private jet FBO terminal sign
 
-### `landmarks\` — Arenas, Stadium, PortMiami, Marina, Bayside, Raceways & FPL (15 textures)
+### `landmarks\` — Arenas, Stadium, PortMiami, Marina, Bayside, Raceways & FPL (17 textures)
 - **Kaseya Center / Miami Heat** jumbotron wrap & flag
 - **Hard Rock Stadium / Miami Dolphins / NFL** column signs & directory map
 - **PortMiami** entrance & cruise signage
@@ -83,7 +107,13 @@ Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` 
 - **FPL (Florida Power & Light)** Downtown Substation & Turkey Point notices
 - **Miami Parking Authority** downtown garage crest
 
-### `police\` (11 textures) · `nightlife\` (2 textures) · `banks\` (6 textures)
+### `police-cars\` (61 textures) · `highways\` (2 textures)
+- Door, hood, trunk and bumper lettering for the departments listed above, and the SunPass logo on toll road signs
+
+### Road signs: `mods\stream\real-miami-roads\` (859 models)
+- Delete this folder to get the game's own road signs back. Needs `plugins\vise-vfs.asi`, which comes with VISE.
+
+### `police\` (15 textures) · `nightlife\` (2 textures) · `banks\` (6 textures)
 - **City of Miami Police Dept** HQ seal, **Cruiser Dashboard MDT Computer** (`0x8954C2D08F14BF12`) & tactical vest back
 - **Miami-Dade Police Dept** uniform & shoulder patch · **Miami Beach Police** patrol decal · **State of Florida LE Accreditation** seal
 - **Monroe County Sheriff** 5-point star · **Collier County Fire Rescue** · **Monroe County Fire Rescue**
@@ -95,9 +125,10 @@ Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` 
 
 ## Requirements & Installation
 - GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer** (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v1.3.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+1. Close GTA VI, extract `Real-Miami-Signs-v1.5.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
-3. Double-click **`Uninstall.bat`** anytime to revert 100% to stock.
+3. Restart the game after installing: road signs are read when the game starts.
+4. Double-click **`Uninstall.bat`** anytime to go back to stock. No game file is changed.
 
 ## License
-MIT License — see [LICENSE](LICENSE). All texture artwork is 100% original fan-made graphics (no copyrighted Rockstar assets redistributed).
+MIT License for the scripts and original artwork, see [LICENSE](LICENSE). The road signs and car decals are edited versions of the game's own files, so parts of them belong to Rockstar Games. Brand and agency names belong to their owners. Fan-made, non-commercial, for offline single-player use only.

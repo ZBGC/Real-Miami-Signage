@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signs v1.4.0 (.dgtex runtime texture pack) into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v1.5.0 (.dgtex runtime texture pack) into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signs v1.4.0 into: $target"
+Write-Host "Installing Real Miami Signs v1.5.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null
@@ -45,6 +45,18 @@ foreach ($f in $files) {
     $dest = Join-Path $dstDir $rel
     New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dest) | Out-Null
     Copy-Item -LiteralPath $f.FullName -Destination $dest -Force
+}
+
+# Road signs with real names (loaded by vise-vfs.asi from mods\stream)
+$roadSrc = Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-roads'
+$roadDst = Join-Path $target 'mods\stream\real-miami-roads'
+if (Test-Path -LiteralPath $roadDst) { Remove-Item -LiteralPath $roadDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $roadDst | Out-Null
+Copy-Item -Path (Join-Path $roadSrc '*') -Destination $roadDst -Force
+$roadCount = @(Get-ChildItem -LiteralPath $roadDst -Filter '*.zdr').Count
+Write-Host "Installed $roadCount road sign models into $roadDst" -ForegroundColor Green
+if (-not (Test-Path -LiteralPath (Join-Path $target 'plugins\vise-vfs.asi'))) {
+    Write-Host 'WARNING: plugins\vise-vfs.asi is missing, so the road signs will not show. Everything else works.' -ForegroundColor Yellow
 }
 
 # Ensure vise-textures.asi can find data\ttdb on VODKA setups where vodka.exe is outside the game folder
@@ -72,5 +84,5 @@ if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath 
 }
 
 Write-Host "Installed $($files.Count) .dgtex texture override(s) into $dstDir" -ForegroundColor Green
-Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, airport, landmarks, police, nightlife, banks) to disable that category.' -ForegroundColor Cyan
+Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, airport, landmarks, police, police-cars, highways, nightlife, banks) to disable that category.' -ForegroundColor Cyan
 Write-Host 'Start GTA VI and check vise.log for "[vise-textures] applying ... pool(s) of texture changes".' -ForegroundColor Green
