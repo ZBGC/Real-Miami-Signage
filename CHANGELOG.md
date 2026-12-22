@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0] - 2026-12-22
+- **Wave 2 Law Enforcement, Official Seals, Florida Plates, Fuel Tankers & Real SunPass (`98` Total Native `.dgtex` Overrides!):**
+  - **5 New Official Law Enforcement Overrides (`police\`):** **Monroe County Sheriff's Office** 5-point patrol car door star (with official Great Seal of Florida), **Fort Lauderdale Police Dept (FLPD)** uniform & dual shoulder patches (official Fort Lauderdale seal), **Broward County Sheriff's Office** official star shield, **City of Clewiston / Hendry County Police** shoulder patch (official Florida seal), and **City of Miami Police Dept** bumper sticker.
+  - **2 New Florida Specialty Plates (`plates\`):** **Florida — Miami Design District** matte-black luxury plate & **Florida — Sunshine State Rail Safety** plate.
+  - **2 Real Fuel Tanker Stripes (`chains\`):** **Chevron** & **Shell** tanker truck stripes with official logos.
+  - **Miami Heat Bumper Sticker (`landmarks\`):** **HEAT TIL I DIE** bumper sticker with official Miami Heat flaming basketball logo.
+  - **Real Official SunPass Upgrade (`airport\`):** Upgraded `mia_sunpass_garage_sign.dgtex` with the authentic official **SunPass Prepaid Toll Program** logo.
+
 ## [1.3.0] - 2026-12-21
 - **Mega Police/EMS, Complete Metrorail, Waterfront & Loose Plates Expansion (+19 new `.dgtex` overrides — 88 total!):**
   - **`police/` (+10 new — 11 total):**
