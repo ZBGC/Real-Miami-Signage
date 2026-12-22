@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signs v1.5.0 (.dgtex runtime texture pack) into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v1.6.0 (1,879 real road signs + 161 .dgtex texture overrides) into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signs v1.5.0 into: $target"
+Write-Host "Installing Real Miami Signs v1.6.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null

@@ -2,21 +2,26 @@
 
 ![Real Miami Signs Banner](docs/banner.jpg)
 
-**859 highway and street signs with real road names, 61 real police car decals, plus 98 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi`.**
+**1,879 highway and street signs with real road names, 61 real police car decals, plus 98 non-destructive 3D world signs, live Florida & Georgia license plates, complete Miami-Dade Metrorail signage/route map/EASY Card posters, Miami Police MDT & uniforms, Miami Beach Police, Jackson Memorial Hospital ambulance decals, Collier/Monroe County Fire Rescue, Monroe County Sheriff, Miami Beach Marina, Bayside Marketplace flags, E11EVEN Valet, MIA airport boards, PortMiami, Pollo Tropical, Flanigan's, Publix, Wawa, 7-Eleven, Dunkin', Chick-fil-A, McDonald's, Walgreens, CVS, Starbucks, Chevron, Shell, FPL, bus-stop ads, Kaseya Center, Hard Rock Stadium, and bank ATM overrides for GTA VI (1.0.2.1) via VISE 0.9.5+'s `vise-textures.asi` and `vise-vfs.asi`.**
 
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD, airport names + 10 custom Miami map blips)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo — 161 `.dgtex` overrides + 859 road sign models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo — 161 `.dgtex` overrides + 1,879 road sign models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(crash-free car/firearm brands + 109 `.dgtex`: 82 badges, Chevy gauge, 8 ammo boxes & 8 Miami sports jerseys/Rolex)*
 
-## New in v1.5.0
+## New in v1.6.0
+- **Fixed `Miami Airport` clipping into the airplane icon (`[✈]`):** The sign builder now detects non-text pictogram/icon meshes on every sign (airplane symbols, shields, arrows) and automatically keeps re-lettered text clear of every icon with proper margin.
+- **Fixed `I-397` shields → `I-395`:** All 47 `397` interstate shields (`NORTH PortMiami / I-95 TO I-395 / Downtown`) now show real **I-395**.
+- **Expanded from 859 to 1,879 real highway & street sign models (3,874 swaps, 0 errors):** Packs every validated changed sign across the entire map, including previously skipped supplemental & arterial signs such as **Coconut Grove Playhouse** (`Peacock Bay Playhouse`).
+
+## Highway Signs & Police Cars (v1.5.0–v1.6.0)
 
 ![Real highway signs, before and after](docs/preview_v150_highways.png)
 ![Real police car lettering, before and after](docs/preview_v150_police.png)
 
-**Highway and street signs.** 859 sign models, used 1,134 times around the map, now carry real names and route numbers:
+**Highway and street signs.** 1,879 sign models around the map now carry real names and route numbers:
 
 | Game | Real |
 |---|---|
@@ -25,7 +30,7 @@ Part of the **Real Miami Suite**:
 | Belville, Ambrosia, Port Gellhorn | Ocala, Clewiston, Panama City |
 | Lake Leonida, Leonida Keys | Lake Okeechobee, Florida Keys |
 | Sahara Arena, Fleeca Field | Kaseya Center, Hard Rock Stadium |
-| Routes 97, 297, 404, 628 | 95, 395, 195, 826 |
+| Routes 97, 297, 397, 404, 628 | 95, 395, 395, 195, 826 |
 | Routes 35, 82 | 27, 41 |
 
 **Police cars.** 61 decals: City of Miami, Miami-Dade, Miami Beach, Fort Lauderdale, and state cars (FHP, Florida Department of Corrections).
@@ -110,7 +115,7 @@ Replaces live vehicle plates across `ttdb_vehicles_loose_0_1.ttpf` / `1_1.ttpf` 
 ### `police-cars\` (61 textures) · `highways\` (2 textures)
 - Door, hood, trunk and bumper lettering for the departments listed above, and the SunPass logo on toll road signs
 
-### Road signs: `mods\stream\real-miami-roads\` (859 models)
+### Road signs: `mods\stream\real-miami-roads\` (1,879 models)
 - Delete this folder to get the game's own road signs back. Needs `plugins\vise-vfs.asi`, which comes with VISE.
 
 ### `police\` (15 textures) · `nightlife\` (2 textures) · `banks\` (6 textures)
