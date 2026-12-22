@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.0] - 2026-12-21
+- **Massive Florida Plates, Metrorail, Storefronts & Bus-Stop Billboards Expansion (+33 new `.dgtex` overrides — 69 total!)** across **9 modular subfolders**:
+  - **`plates/` (NEW — 15 live Florida license plates):** Standard **Florida `MYFLORIDA.COM` / `SUNSHINE STATE`** (green peninsula + twin oranges), Vintage 1975 Florida, Save the Everglades, Miami Beach Endless Summer, Classic Green Florida, **Miami Heat**, **Miami Dolphins**, **Miami Marlins**, **University of Miami**, **Inter Miami CF**, **Miami Law Enforcement**, **Florida Highway Patrol (FHP)** black & gold, plus **Florida City / County / State** official government plates.
+  - **`transit/` (NEW — 2 Miami-Dade Metrorail interior textures):** Complete **Miami-Dade Transit / Metrorail / Metromover / MIA Mover** interior signage & safety labels (`305-891-3131`) + full interior **Miami-Dade Metrorail & Metromover Route Map** (*MIA Terminal, MIA Central, Coconut Grove, Brickell, Downtown, Govt. Center, Bayfront Park, Museum Park, Arsht Center, Overtown, Hard Rock Stadium*).
+  - **`chains/` (+8 new — 21 total):** **Flanigan's Seafood Bar & Grill** (highway rest sign & storefront sign), **Dunkin'**, **Walgreens 24hr Pharmacy**, **Chick-fil-A** (rest sign & Drive-Thru storefront), **McDonald's**, and **Uber Eats** delivery sidewalk A-frame.
+  - **`billboards/` (NEW — 6 Miami street bus-stop ad posters):** **Miami Heat (Kaseya Center)**, **Miami Dolphins (Hard Rock Stadium)**, **Inter Miami CF**, **Wawa Hoagiefest**, **Dunkin' Iced Coffee**, and **CVS Pharmacy 24hr**.
+  - **`landmarks/` (+2 new — 12 total):** **Homestead-Miami Speedway** *(replaces Boone Speedway Hamlet)* and **Sebring International Raceway** *(replaces Ambrosia Raceway Park)*.
+
 ## [1.1.1] - 2026-12-21
 - Corrected `prefab_am_sign_rest_evrgnmall_01a` (`0x1B9617D9EC61B920`): replaced `aventura_mall_sign.dgtex` with **`sawgrass_mills_sign.dgtex`** (**Sawgrass Mills — Sunrise, Florida**) to accurately match Evergreen Mall of Waning Sands in Broward County.
 

@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signage v1.1.0 (.dgtex runtime texture pack) into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v1.2.0 (.dgtex runtime texture pack) into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signage v1.1.1 into: $target"
+Write-Host "Installing Real Miami Signs v1.2.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null
@@ -72,5 +72,5 @@ if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath 
 }
 
 Write-Host "Installed $($files.Count) .dgtex texture override(s) into $dstDir" -ForegroundColor Green
-Write-Host 'Tip: You can delete any subfolder (landmarks, airport, chains, police, nightlife, banks) to disable that category.' -ForegroundColor Cyan
+Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, airport, landmarks, police, nightlife, banks) to disable that category.' -ForegroundColor Cyan
 Write-Host 'Start GTA VI and check vise.log for "[vise-textures] applying ... pool(s) of texture changes".' -ForegroundColor Green
