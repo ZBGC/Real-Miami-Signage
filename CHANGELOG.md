@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.9.0] - 2026-12-23
+- **The Brightline:** the passenger train's engine wears Brightline's yellow and white livery, the coaches carry the logo, and the ticket machines at the stations match.
+- **Real banks, outside and inside:** TD Bank (Fleeca), Chase (Leonida National), Truist (ShoreFront), Regions (Druthers), Wells Fargo (Hobbs Milford), Bank of America, Citibank, Santander, Capital One, PNC and HSBC, with lit letters over the doors and the right posters, counters and bank machines.
+- **Real cards:** Visa, Mastercard, American Express, Discover and Cash App on card readers, doors and in wallets.
+- **Real city signs:** Homestead, Hollywood Beach, Key Largo, Clewiston, Pahokee and Ocala welcome signs, with the official city seals where the game shows a seal.
+- **Wendy's** instead of Billie Bob's: the building, the roadside sign and the posters.
+- **Gas stations, rebuilt:** Xero is Exxon, RON is Shell, Globe Oil is Gulf and Arrow is Mobil. The game's names were part of the buildings themselves, so 33 station and sign models now carry the real raised letters, near and far. Mobil's canopies, pumps, notices and fuel trucks are done too.
+- **7-Eleven instead of 24/7**, on the wall boards, the giant roadside signs, posters, windows and canopies.
+- **70 more store fronts with the real logo built in.** Many shops had the game's name as raised letters in the wall. They now carry the real logo: Popeyes, Arby's, Burger King, Taco Bell, Starbucks, Jersey Mike's, Dairy Queen, Dunkin', Checkers, 7-Eleven, Levi's, Adidas, Nike, H&M, Gucci, Uniqlo, Champs Sports, Dick's, Fanatics, Foot Locker, Chase, Citibank, TD Bank, HSBC and Truist.
+- **Nathan's Famous instead of Wiener Club:** the restaurants, their roadside signs, the downtown sign, posters, window stickers and menu, and the highway food sign.
+- **Checkers instead of Marbles:** roadside signs, rest stops and food court signs.
+- **The Kaseya Center:** the big sign and the roof carry the official Kaseya Center logo, and the players on the walls wear Miami.
+- **The Nike store at the Kaseya Center, inside and out:** the standing letters, the outlines on the floor and ceiling, video walls, ticker, stickers, curtain and glass. **Champs Sports** posters for Alpha Sports, and a **Levi's** poster for Slinger.
+- **More real names on buildings:** Marriott, Days Inn, Amazon, GEICO, Publix, Staples, JCPenney, Rolex, Sbarro, Jamba, Dunkin', T-Mobile, Buc-ee's, DHL, Miami Toyota and the Miami-Dade police building.
+- **Real firms on trucks, vans and planes:** FedEx, DHL, USPS, U-Haul, Amazon, Exxon, Shell, Gulf, Mobil, 7-Eleven, Enterprise, Caterpillar, Mack, Lufthansa, American Airlines and Qantas.
+- **Signs far away** no longer switch back to the game's names: 32 distance pictures replaced.
+- **Route shields on roadside posts:** 404 is now 195, 97 is 95, 397 and 297 are 395, 628 is 826, 82 is 41, 35 is 27. 133 more signs, near and far. **Shields painted on the road:** 97 now reads 95 and 397 reads 395. The painted 404 and 297 are not changed yet.
+- **69 Florida plates and plate parts**, so LEONIDA no longer shows on the plates that were left out before.
+- **Fix:** some pictures had small broken blocks in them. They have been made again.
+
 ## [1.8.0] - 2026-12-22
 - **Pollo Tropical:** all six restaurants and the tall roadside sign, with the real logo as raised letters, and 32 matching textures.
 - **Gas stations, banks and stores:** 57 textures for Shell, Chevron, Mobil, Exxon, Wawa, 7-Eleven, Starbucks, Taco Bell, Target, Chase, Bank of America, Citibank and Wells Fargo.

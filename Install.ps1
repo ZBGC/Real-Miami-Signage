@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signs v1.8.0 into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v1.9.0 into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signs v1.8.0 into: $target"
+Write-Host "Installing Real Miami Signs v1.9.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 # Start clean, so nothing left by an older version overrides the new textures
@@ -55,15 +55,27 @@ $roadDst = Join-Path $target 'mods\stream\real-miami-roads'
 if (Test-Path -LiteralPath $roadDst) { Remove-Item -LiteralPath $roadDst -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $roadDst | Out-Null
 Copy-Item -Path (Join-Path $roadSrc '*') -Destination $roadDst -Force
-$roadCount = @(Get-ChildItem -LiteralPath $roadDst -Filter '*.zdr').Count
+$roadCount = @(Get-ChildItem -LiteralPath $roadDst -File).Count
 Write-Host "Installed $roadCount road sign models into $roadDst" -ForegroundColor Green
 
-# Restaurant buildings with the real Pollo Tropical letters (same loader)
+# Restaurants, banks and stores with the real letters (same loader)
 $storeDst = Join-Path $target 'mods\stream\real-miami-storefronts'
 if (Test-Path -LiteralPath $storeDst) { Remove-Item -LiteralPath $storeDst -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $storeDst | Out-Null
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-storefronts\*') -Destination $storeDst -Force
-Write-Host "Installed $(@(Get-ChildItem -LiteralPath $storeDst -Filter '*.zdr').Count) storefront models" -ForegroundColor Green
+# Gas stations and store signs with the real logos (same loader)
+$stationDst = Join-Path $target 'mods\stream\real-miami-stations'
+if (Test-Path -LiteralPath $stationDst) { Remove-Item -LiteralPath $stationDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $stationDst | Out-Null
+Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-miami-stations\*') -Destination $stationDst -Force
+# Town welcome signs with the real names, and the Brightline engine (same loader)
+foreach ($name in @('real-miami-towns', 'real-miami-train')) {
+    $extraDst = Join-Path $target "mods\stream\$name"
+    if (Test-Path -LiteralPath $extraDst) { Remove-Item -LiteralPath $extraDst -Recurse -Force }
+    New-Item -ItemType Directory -Force -Path $extraDst | Out-Null
+    Copy-Item -Path (Join-Path $PSScriptRoot "bin\mods\stream\$name\*") -Destination $extraDst -Force
+}
+Write-Host "Installed $(@(Get-ChildItem -LiteralPath $storeDst -File).Count) storefront and $(@(Get-ChildItem -LiteralPath $stationDst -File).Count) gas station models" -ForegroundColor Green
 $viseInfo = Join-Path $target 'vise-bundle.json'
 if (Test-Path -LiteralPath $viseInfo) {
     try {

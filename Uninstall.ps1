@@ -32,7 +32,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll in that folder.' }
 }
 
-foreach ($rel in @('mods\textures\real-miami', 'mods\stream\real-miami-roads', 'mods\stream\real-miami-storefronts')) {
+foreach ($rel in @('mods\textures\real-miami', 'mods\stream\real-miami-roads', 'mods\stream\real-miami-storefronts', 'mods\stream\real-miami-stations', 'mods\stream\real-miami-towns', 'mods\stream\real-miami-train')) {
     $dstDir = Join-Path $target $rel
     if (Test-Path -LiteralPath $dstDir) {
         Remove-Item -LiteralPath $dstDir -Recurse -Force
