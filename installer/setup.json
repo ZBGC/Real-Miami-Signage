@@ -1,0 +1,112 @@
+{
+ "id": "Real Miami Signs",
+ "title": "Real Miami Signs",
+ "version": "2.0.1",
+ "whole": false,
+ "done": "Done. Start the game to see everything.",
+ "parts": [
+  {
+   "id": "roads",
+   "name": "Road and city signs",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-roads",
+    "mods/stream/real-miami-towns",
+    "mods/textures/real-miami/highways",
+    "mods/textures/real-miami/towns"
+   ],
+   "files": [],
+   "count": 2055,
+   "bytes": 166837072
+  },
+  {
+   "id": "stores",
+   "name": "Stores, food, banks and gas",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-storefronts",
+    "mods/stream/real-miami-stations",
+    "mods/textures/real-miami/storefronts",
+    "mods/textures/real-miami/chains",
+    "mods/textures/real-miami/nike-store",
+    "mods/textures/real-miami/banks",
+    "mods/textures/real-miami/gas-stations-and-banks",
+    "mods/textures/real-miami/pollo-tropical",
+    "mods/textures/real-miami/landmarks",
+    "mods/textures/real-miami/airport",
+    "mods/textures/real-miami/nightlife",
+    "mods/textures/real-miami/far-signs"
+   ],
+   "files": [],
+   "count": 1458,
+   "bytes": 1548412544
+  },
+  {
+   "id": "billboards",
+   "name": "Billboards",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/billboards"
+   ],
+   "files": [],
+   "count": 110,
+   "bytes": 90430464
+  },
+  {
+   "id": "transit",
+   "name": "Brightline and Metrorail",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-miami-train",
+    "mods/textures/real-miami/transit"
+   ],
+   "files": [],
+   "count": 16,
+   "bytes": 30632496
+  },
+  {
+   "id": "police",
+   "name": "Police and fire",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/police",
+    "mods/textures/real-miami/police-cars"
+   ],
+   "files": [],
+   "count": 222,
+   "bytes": 91184128
+  },
+  {
+   "id": "trucks",
+   "name": "Trucks and license plates",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-miami/vehicles",
+    "mods/textures/real-miami/plates"
+   ],
+   "files": [],
+   "count": 222,
+   "bytes": 73522176
+  }
+ ],
+ "roots": [
+  "mods/textures/real-miami"
+ ],
+ "old": [],
+ "radio": false
+}

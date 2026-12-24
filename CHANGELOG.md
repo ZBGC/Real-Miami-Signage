@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.1] - 2026-12-24
+- **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.
+- **Sedano's** in its own red, black and white, and the name on the map to match.
+- **The museum on Washington Avenue** is the Smithsonian, on the plaque and on the doors.
+- **Banks:** Truist in purple outside and inside, with letters that read the right way round. Citibank inside no longer mirrored, with new window lettering. The card machines of all banks lost the last traces of the old logos.
+- **Champs Sports and Fanatics inside:** posters, window pictures, counter and hanging signs. Uniqlo's posters too.
+- **Billboards:** E11EVEN, LIV, Nike, Rolex, Gucci, Goodyear, Honda, 7-Eleven, FPL, TD Bank, USPS, U.S. Sugar and Jackson Health.
+- **Also real now:** Ford dealer, Hilton, Enterprise and Avis at the airport, AmeriGas, the post office, Miami Fire Rescue, Miami Beach Ocean Rescue, Miami-Dade Water and Sewer, Miami-Dade Transit and the Miami Theater, which no longer overlaps the old name.
+- **From far away:** the game shows a simple copy of each block at a distance, and those copies still had the old signs. Posters, window art and flat signs of 65 buildings now match there too. Raised letters on distant copies still show the old shape.
+- **New installer:** one window with Install, Update and Uninstall.
+
 ## [2.0.0] - 2026-12-23
 - **Sawgrass Mills**, the whole outlet mall that was called Evergreen Mall: the tower signs, more than 100 store fronts and window signs, the posters and the map boards with a real list of stores. Among them Gucci, Louis Vuitton, Versace, Ferragamo, Coach, Kate Spade, Hugo Boss, Michael Kors, Calvin Klein, Victoria's Secret, Tommy Hilfiger, Ralph Lauren, Vans, Skechers, Crocs, Gap, Express, American Eagle, Hollister, Forever 21, Under Armour, The North Face, Sephora, Pandora, Swarovski, Disney Store, House of Hoops, Dunkin' and Auntie Anne's.
 - **Downtown and the beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, FedEx Office, CVS, Verizon, AT&T, Best Buy, FPL, Uber stops, and Miami Beach where the signs still said Vice Beach.

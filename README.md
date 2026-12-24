@@ -7,13 +7,26 @@
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(562 real names on the map, real logo pins and city logos)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,146 textures, 2,012 road sign models, 682 building, city sign and train models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,347 textures, 2,012 road sign models, 700 building, city sign and train models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,155 real car, gun and clothing names, real badges, jerseys and clothes)*
 
+## New in v2.0.1
+
+![New in v2.0.1](docs/whats_new.jpg)
+
+- **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.
+- **Sedano's** in its own red, black and white, and the name on the map to match.
+- **The museum on Washington Avenue** is the Smithsonian, on the plaque and on the doors.
+- **Banks:** Truist in purple outside and inside, with letters that read the right way round. Citibank inside no longer mirrored, with new window lettering. The card machines of all banks lost the last traces of the old logos.
+- **Champs Sports and Fanatics inside:** posters, window pictures, counter and hanging signs. Uniqlo's posters too.
+- **Billboards:** E11EVEN, LIV, Nike, Rolex, Gucci, Goodyear, Honda, 7-Eleven, FPL, TD Bank, USPS, U.S. Sugar and Jackson Health.
+- **Also real now:** Ford dealer, Hilton, Enterprise and Avis at the airport, AmeriGas, the post office, Miami Fire Rescue, Miami Beach Ocean Rescue, Miami-Dade Water and Sewer, Miami-Dade Transit and the Miami Theater, which no longer overlaps the old name.
+- **From far away:** the game shows a simple copy of each block at a distance, and those copies still had the old signs. Posters, window art and flat signs of 65 buildings now match there too. Raised letters on distant copies still show the old shape.
+- **New installer:** one window with Install, Update and Uninstall.
+
 ## New in v2.0.0
 
-![New in v2.0.0](docs/whats_new.jpg)
 ![Sawgrass Mills](docs/preview_v200_sawgrass.jpg)
 ![Real stores in the city](docs/preview_v200_city.jpg)
 ![Inside the banks and restaurants](docs/preview_v200_inside.jpg)
@@ -182,7 +195,7 @@ Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Prot
 
 ## Requirements & Installation
 - GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v2.0.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+1. Close GTA VI, extract `Real-Miami-Signage-v2.0.1.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Restart the game after installing: road signs are read when the game starts.
 4. Double-click **`Uninstall.bat`** anytime to go back to stock. No game file is changed.
