@@ -7,14 +7,25 @@
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(562 real names on the map, real logo pins and city logos)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,348 textures, 2,012 road sign models, 700 building, city sign and train models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,374 textures, 2,012 road sign models, 703 building, city sign and train models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
 - [Real-iPhone](https://github.com/ZBGC/Real-iPhone) *(the phone as an iPhone 18 Pro, with the official apps)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,155 real car, gun and clothing names, real badges, jerseys and clothes)*
 
+## New in v2.1.0
+
+![New in v2.1.0](docs/whats_new.jpg)
+
+- **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
+- **Adrienne Arsht Center:** both halls carry the center's own sign with its symbol, instead of the old arts center.
+- **Kaseya Center, outside and inside:** Miami Heat and Florida flags at the entrance, Heat ticket posters, gate signs and office banners, framed Wade and Mourning jerseys, and Nike walls.
+- **Louis Vuitton at Sawgrass Mills:** the LV monogram on all four walls. The colorful windows come with Real Brands VI.
+- **Trucks and stickers:** the prints of Exxon, Chevron, U-Haul, 7-Eleven and Subaru are redrawn and no longer mix with the old names. Twelve more stickers on trucks, boats and cars say Florida, Miami Beach, Biscayne Bay and Miami-Dade.
+- **7-Eleven from a distance:** the old numbers no longer shine through the sign.
+- **The installer finds Tequila** as well as VODKA, and the folder it is started from.
+
 ## New in v2.0.2
 
-![New in v2.0.2](docs/whats_new.jpg)
 
 - **The museum on Washington Avenue** is now the Wolfsonian, the real museum on that street, with FIU's letters on the plaque and the doors.
 
@@ -201,7 +212,7 @@ Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Prot
 
 ## Requirements & Installation
 - GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v2.0.1.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+1. Close GTA VI, extract `Real-Miami-Signage-v2.1.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Restart the game after installing: road signs are read when the game starts.
 4. Double-click **`Uninstall.bat`** anytime to go back to stock. No game file is changed.

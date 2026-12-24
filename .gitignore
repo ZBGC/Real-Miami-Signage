@@ -3,3 +3,6 @@ dist/
 .DS_Store
 Thumbs.db
 install-log.txt
+
+# the distant copies of the city blocks are large and only in the release zips
+bin/mods/stream/real-miami-far/

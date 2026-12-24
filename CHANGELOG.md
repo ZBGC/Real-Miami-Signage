@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.0] - 2026-12-24
+- **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
+- **Adrienne Arsht Center:** both halls carry the center's own sign with its symbol, instead of the old arts center.
+- **Kaseya Center, outside and inside:** Miami Heat and Florida flags at the entrance, Heat ticket posters, gate signs and office banners, framed Wade and Mourning jerseys, and Nike walls.
+- **Louis Vuitton at Sawgrass Mills:** the LV monogram on all four walls. The colorful windows come with Real Brands VI.
+- **Trucks and stickers:** the prints of Exxon, Chevron, U-Haul, 7-Eleven and Subaru are redrawn and no longer mix with the old names. Twelve more stickers on trucks, boats and cars say Florida, Miami Beach, Biscayne Bay and Miami-Dade.
+- **7-Eleven from a distance:** the old numbers no longer shine through the sign.
+- **The installer finds Tequila** as well as VODKA, and the folder it is started from.
+
 ## [2.0.2] - 2026-12-24
 - **The museum on Washington Avenue** is now the Wolfsonian, the real museum on that street, with FIU's letters on the plaque and the doors.
 
