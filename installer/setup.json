@@ -1,7 +1,7 @@
 {
  "id": "Real Miami Signs",
  "title": "Real Miami Signs",
- "version": "2.0.1",
+ "version": "2.0.2",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -44,8 +44,8 @@
     "mods/textures/real-miami/far-signs"
    ],
    "files": [],
-   "count": 1458,
-   "bytes": 1548412544
+   "count": 1459,
+   "bytes": 1549854848
   },
   {
    "id": "billboards",

@@ -7,13 +7,19 @@
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(562 real names on the map, real logo pins and city logos)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,347 textures, 2,012 road sign models, 700 building, city sign and train models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,348 textures, 2,012 road sign models, 700 building, city sign and train models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
+- [Real-iPhone](https://github.com/ZBGC/Real-iPhone) *(the phone as an iPhone 18 Pro, with the official apps)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,155 real car, gun and clothing names, real badges, jerseys and clothes)*
+
+## New in v2.0.2
+
+![New in v2.0.2](docs/whats_new.jpg)
+
+- **The museum on Washington Avenue** is now the Wolfsonian, the real museum on that street, with FIU's letters on the plaque and the doors.
 
 ## New in v2.0.1
 
-![New in v2.0.1](docs/whats_new.jpg)
 
 - **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.
 - **Sedano's** in its own red, black and white, and the name on the map to match.

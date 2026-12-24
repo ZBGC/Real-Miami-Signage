@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.0.2] - 2026-12-24
+- **The museum on Washington Avenue** is now the Wolfsonian, the real museum on that street, with FIU's letters on the plaque and the doors.
+
 ## [2.0.1] - 2026-12-24
 - **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.
 - **Sedano's** in its own red, black and white, and the name on the map to match.
