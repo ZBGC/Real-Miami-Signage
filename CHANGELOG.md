@@ -1,7 +1,16 @@
 # Changelog
 
+## [2.0.0] - 2026-12-23
+- **Sawgrass Mills**, the whole outlet mall that was called Evergreen Mall: the tower signs, more than 100 store fronts and window signs, the posters and the map boards with a real list of stores. Among them Gucci, Louis Vuitton, Versace, Ferragamo, Coach, Kate Spade, Hugo Boss, Michael Kors, Calvin Klein, Victoria's Secret, Tommy Hilfiger, Ralph Lauren, Vans, Skechers, Crocs, Gap, Express, American Eagle, Hollister, Forever 21, Under Armour, The North Face, Sephora, Pandora, Swarovski, Disney Store, House of Hoops, Dunkin' and Auntie Anne's.
+- **Downtown and the beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, FedEx Office, CVS, Verizon, AT&T, Best Buy, FPL, Uber stops, and Miami Beach where the signs still said Vice Beach.
+- **Inside the buildings:** the banks (TD Bank, Chase, Citibank, Santander, Truist, Regions, BankUnited, Bank of America) with their letters, posters, carpets and doors, Burger King, Popeyes, Arby's, the shops of the downtown mall, the airport and the hospital.
+- **Police and towns:** Miami Police Department over the door, Miami-Dade, Fort Lauderdale, Homestead, Naples and Key Largo on the seals, and real town names on fire stations, town halls and signs. The sugar mill in Clewiston is U.S. Sugar.
+- **Vehicles:** the fuel tankers are Exxon, the moving trucks are U-Haul, the rental cars are Enterprise and the city bikes are Citi Bike. Truck adverts for Gucci, Rolex, Dior, Nike, Ford, 7-Eleven, Coca-Cola, Budweiser, Swarovski, Telemundo and Popeyes. License plates of New Jersey, New York, California, Texas, Georgia and North Dakota for cars from out of state.
+- **DoorDash** instead of Hotbox on shop doors and delivery bags.
+- **Fix:** TD Bank windows no longer show Chase posters, and leftover Eris signs in the Nike store are gone.
+
 ## [1.9.0] - 2026-12-23
-- **The Brightline:** the passenger train's engine wears Brightline's yellow and white livery, the coaches carry the logo, and the ticket machines at the stations match.
+- **The Brightline:** the passenger train carries Brightline's logo, and the ticket machines and the timetable inside match. The body keeps the game's own blue stripes for now.
 - **Real banks, outside and inside:** TD Bank (Fleeca), Chase (Leonida National), Truist (ShoreFront), Regions (Druthers), Wells Fargo (Hobbs Milford), Bank of America, Citibank, Santander, Capital One, PNC and HSBC, with lit letters over the doors and the right posters, counters and bank machines.
 - **Real cards:** Visa, Mastercard, American Express, Discover and Cash App on card readers, doors and in wallets.
 - **Real city signs:** Homestead, Hollywood Beach, Key Largo, Clewiston, Pahokee and Ocala welcome signs, with the official city seals where the game shows a seal.

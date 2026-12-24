@@ -7,17 +7,31 @@
 Part of the **Real Miami Suite**:
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(562 real names on the map, real logo pins and city logos)*
-- **Real-Miami-Signage / Real Miami Signs** *(this repo: 824 textures, 2,012 road sign models, 177 building, city sign and train models)*
+- **Real-Miami-Signage / Real Miami Signs** *(this repo: 1,146 textures, 2,012 road sign models, 682 building, city sign and train models)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,155 real car, gun and clothing names, real badges, jerseys and clothes)*
 
+## New in v2.0.0
+
+![New in v2.0.0](docs/whats_new.jpg)
+![Sawgrass Mills](docs/preview_v200_sawgrass.jpg)
+![Real stores in the city](docs/preview_v200_city.jpg)
+![Inside the banks and restaurants](docs/preview_v200_inside.jpg)
+
+- **Sawgrass Mills**, the whole outlet mall that was called Evergreen Mall: the tower signs, more than 100 store fronts and window signs, the posters and the map boards with a real list of stores. Among them Gucci, Louis Vuitton, Versace, Ferragamo, Coach, Kate Spade, Hugo Boss, Michael Kors, Calvin Klein, Victoria's Secret, Tommy Hilfiger, Ralph Lauren, Vans, Skechers, Crocs, Gap, Express, American Eagle, Hollister, Forever 21, Under Armour, The North Face, Sephora, Pandora, Swarovski, Disney Store, House of Hoops, Dunkin' and Auntie Anne's.
+- **Downtown and the beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, FedEx Office, CVS, Verizon, AT&T, Best Buy, FPL, Uber stops, and Miami Beach where the signs still said Vice Beach.
+- **Inside the buildings:** the banks (TD Bank, Chase, Citibank, Santander, Truist, Regions, BankUnited, Bank of America) with their letters, posters, carpets and doors, Burger King, Popeyes, Arby's, the shops of the downtown mall, the airport and the hospital.
+- **Police and towns:** Miami Police Department over the door, Miami-Dade, Fort Lauderdale, Homestead, Naples and Key Largo on the seals, and real town names on fire stations, town halls and signs. The sugar mill in Clewiston is U.S. Sugar.
+- **Vehicles:** the fuel tankers are Exxon, the moving trucks are U-Haul, the rental cars are Enterprise and the city bikes are Citi Bike. Truck adverts for Gucci, Rolex, Dior, Nike, Ford, 7-Eleven, Coca-Cola, Budweiser, Swarovski, Telemundo and Popeyes. License plates of New Jersey, New York, California, Texas, Georgia and North Dakota for cars from out of state.
+- **DoorDash** instead of Hotbox on shop doors and delivery bags.
+- **Fix:** TD Bank windows no longer show Chase posters, and leftover Eris signs in the Nike store are gone.
+
 ## New in v1.9.0
 
-![New in v1.9.0](docs/whats_new.jpg)
 ![Real city signs](docs/preview_v190_cities.jpg)
 ![Real stores and gas stations](docs/preview_v190_stores.png)
 
-- **The Brightline:** the passenger train's engine wears Brightline's yellow and white livery, the coaches carry the logo, and the ticket machines at the stations match.
+- **The Brightline:** the passenger train carries Brightline's logo, and the ticket machines and the timetable inside match. The body keeps the game's own blue stripes for now.
 - **Real banks, outside and inside:** TD Bank (Fleeca), Chase (Leonida National), Truist (ShoreFront), Regions (Druthers), Wells Fargo (Hobbs Milford), Bank of America, Citibank, Santander, Capital One, PNC and HSBC, with lit letters over the doors and the right posters, counters and bank machines.
 - **Real cards:** Visa, Mastercard, American Express, Discover and Cash App on card readers, doors and in wallets.
 - **Real city signs:** Homestead, Hollywood Beach, Key Largo, Clewiston, Pahokee and Ocala welcome signs, with the official city seals where the game shows a seal.
@@ -97,7 +111,7 @@ Known limits: route numbers painted on the road surface still show the game's nu
 
 ---
 
-## Categories (824 textures)
+## Categories (1,146 textures)
 
 Everything installs into `mods\textures\real-miami\` in **16 subfolders** — delete any subfolder you don't want!
 
@@ -168,7 +182,7 @@ Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Prot
 
 ## Requirements & Installation
 - GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
-1. Close GTA VI, extract `Real-Miami-Signage-v1.9.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
+1. Close GTA VI, extract `Real-Miami-Signage-v2.0.0.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Restart the game after installing: road signs are read when the game starts.
 4. Double-click **`Uninstall.bat`** anytime to go back to stock. No game file is changed.

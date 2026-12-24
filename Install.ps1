@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Miami Signs v1.9.0 into a VISE 0.9.5+ runner folder.
+# Install.ps1 - Installs Real Miami Signs v2.0.0 into a VISE 0.9.5+ runner folder.
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Miami Signs v1.9.0 into: $target"
+Write-Host "Installing Real Miami Signs v2.0.0 into: $target"
 $srcDir = Join-Path $PSScriptRoot 'bin\mods\textures\real-miami'
 $dstDir = Join-Path $target 'mods\textures\real-miami'
 # Start clean, so nothing left by an older version overrides the new textures
@@ -110,6 +110,20 @@ if (-not (Test-Path -LiteralPath $runnerTtdb) -and -not (Test-Path -LiteralPath 
         Write-Host "WARNING: Could not find data\ttdb in '$gameDir'. vise-textures.asi will stay in standby until <runner>\data\ttdb exists." -ForegroundColor Yellow
     }
 }
+
+# Windows checks every new file the first time a program opens it. The game reads all pictures while it starts, and that
+# check made the first start so slow that no picture showed up. Opening them all once here gets it done before the game runs.
+$pictures = @([System.IO.Directory]::GetFiles((Join-Path $target 'mods\textures'), '*.dgtex', [System.IO.SearchOption]::AllDirectories))
+Write-Host "Preparing $($pictures.Count) pictures, so the game shows them on the first start (can take a minute) ..." -ForegroundColor Cyan
+$workers = [runspacefactory]::CreateRunspacePool(1, 4); $workers.Open()
+$jobs = foreach ($part in 0..3) {
+    $ps = [powershell]::Create(); $ps.RunspacePool = $workers
+    [void]$ps.AddScript({ param($all, $part) for ($i = $part; $i -lt $all.Count; $i += 4) { try { [void][System.IO.File]::ReadAllBytes($all[$i]) } catch {} } }).AddArgument($pictures).AddArgument($part)
+    [pscustomobject]@{ Shell = $ps; Handle = $ps.BeginInvoke() }
+}
+foreach ($job in $jobs) { [void]$job.Shell.EndInvoke($job.Handle); $job.Shell.Dispose() }
+$workers.Close()
+Write-Host '  [OK] Pictures ready' -ForegroundColor Green
 
 Write-Host "Installed $($files.Count) .dgtex texture override(s) into $dstDir" -ForegroundColor Green
 Write-Host 'Tip: You can delete any subfolder (plates, transit, billboards, chains, gas-stations-and-banks, pollo-tropical, airport, landmarks, police, police-cars, highways, nightlife, banks) to disable that category.' -ForegroundColor Cyan
