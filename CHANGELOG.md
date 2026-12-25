@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.1] - 2026-12-25
+- **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.
+- **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.
+- **Nike store polish:** replaced the giant glowing entrance arrow with a 3D glowing Nike Swoosh, converted the rotunda sky ceiling to a Nike Swoosh starburst, and cleaned leftover Eris marks from the curved LED ribbon, overlay (`Just Do It.`), shoe customization stand relief, and floating sneaker ads.
+- **More Miami signs & police:** Holiday Inn entrance sign unified with the rooftop sign, FedEx wall logo replacing GoPostal, Kaseya Center flags around the arena plaza, and Key Largo Police cruiser lettering.
+
 ## [2.1.0] - 2026-12-24
 - **Real signs from far away.** The game shows a simple copy of every block at a distance, and those copies still had the old names on them. About 1,060 signs in 255 blocks are rebuilt, so Kaseya Center, Bayside Market, Holiday Inn, Starbucks, Burger King, Citibank, Truist, AT&T, Diesel, Adidas and Sawgrass Mills read the same from across the street as from the sidewalk. These files are large, so they are in the release zips and not in the repository folder.
 - **Adrienne Arsht Center:** both halls carry the center's own sign with its symbol, instead of the old arts center.
