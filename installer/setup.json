@@ -1,7 +1,7 @@
 {
  "id": "Real Miami Signs",
  "title": "Real Miami Signs",
- "version": "2.1.1",
+ "version": "2.1.2",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -34,6 +34,7 @@
     "mods/stream/real-miami-stations",
     "mods/textures/real-miami/storefronts",
     "mods/textures/real-miami/chains",
+    "mods/textures/real-miami/gyms",
     "mods/textures/real-miami/nike-store",
     "mods/textures/real-miami/banks",
     "mods/textures/real-miami/gas-stations-and-banks",
@@ -45,8 +46,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1500,
-   "bytes": 1572434944
+   "count": 1525,
+   "bytes": 1579243440
   },
   {
    "id": "far",
@@ -59,7 +60,7 @@
    ],
    "files": [],
    "count": 255,
-   "bytes": 1289924960
+   "bytes": 1290318176
   },
   {
    "id": "billboards",
@@ -114,8 +115,8 @@
     "mods/textures/real-miami/plates"
    ],
    "files": [],
-   "count": 222,
-   "bytes": 73522176
+   "count": 223,
+   "bytes": 74964480
   }
  ],
  "roots": [

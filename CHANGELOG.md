@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.1.2] - 2026-12-25
+- **Real Miami gyms (3D storefronts & 10 interior textures):**
+  - Replaced 3D `ZENITH` lettering on the Brickell flagship exterior facade (`dn_32c_structure_01_zenith.zdr`), interior backlit lobby (`dn32c_gym_1_gfa_branding.zdr`), and hotel gym lobby (`nb15b_hot1b_gym_lobby_branding.zdr`) with official **Equinox** 3D lettering.
+  - Rebranded 10 interior gym posters, class schedule flyers, review plaques, and wall murals under `mods/textures/real-miami/gyms/` with official **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit** assets.
+- **9 major Miami 3D landmark signs + 6 rebuilt far SLOD bundles:**
+  - **MIA Airport:** terminal hotel `Chariot` → **Marriott**, air cargo `DTH` depot → **DHL**.
+  - **Downtown Miami, Brickell & Miami Beach:** `ARCADIA` / `ARCADIA TOWERS` (3 signs up to 18 m) → **Wells Fargo**, Brickell `AKIO HOTEL` (3 signs up to 23 m) → **Hyatt**, North Beach `Grand View` hotel → **Marriott**.
+  - Rebuilt 6 far skyline/airport SLOD bundles (`dn_10_slod_children`, `dn_21_slod_b_children`, `ap_09_slod_children`, `ap_15_slod1_children`, `dn_14_slod1_children`, `nb_24_slod1_children`) so **Holiday Inn**, glowing green **Cash App** `$`, **Marriott**, **DHL**, and **Wells Fargo** read cleanly from afar.
+- **Exxon Car Wash ghosting & fuel tanker placard fixes:** flattened old `XERO HAND CAR WASH` normal/specular maps so zero ghosting shows through Exxon signs, updated fuel tanker safety placards (`RON`/`XERO`/`ARROW`/`GLOBE OIL` → `SHELL`/`EXXON`/`MOBIL`/`CHEVRON`), and removed 2 duplicate `.dgtex` hash entries.
+
 ## [2.1.1] - 2026-12-25
 - **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.
 - **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.
