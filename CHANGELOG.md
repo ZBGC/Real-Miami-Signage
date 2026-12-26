@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.3.1] - 2026-12-26
+- **Synced v3.2.0 Release Alignment:** updated `vise.mod.json` and `Install.bat` to `2.3.1`.
+
 ## [2.3.0] - 2026-12-26
 - **Global Far-Distance LOD & SLOD2 Visibility Upgrade:** rebuilt and verified **48 city-block LOD bundles** (**22 SLOD1** + **26 SLOD2**, `farverify ok=48/48`) plus **28 new baked `far-signs` textures** — keeping **Cash App** (daytime green `$`), **7-Eleven**, **Holiday Inn**, **Exxon**, **Marriott**, **Amazon**, **DHL**, **Kaseya Center**, **Nike**, **Nobu Miami**, **Fontainebleau**, **Loews Miami Beach**, **1 Hotel South Beach**, **Staples**, **Wells Fargo**, **Verizon**, **FPL**, and dozens more recognizable from 80m out to 350m+.
 - **Bayside Marketplace 3D & Storefront Polish:** replaced 3D `SWALLOW` → **HOLLISTER** and 3D `LEONIDA POLO CLUB` → **RALPH LAUREN** on `dn_05b_block_02_shell.zdr`, and replaced 9 Bayside/Sawgrass textures (**adidas** blade/door/poster, **Foot Locker** round blade sign & poster, **Polo Ralph Lauren** clean polo player silhouettes, **Hollister** clean glass decal, neutral normal & lightmap).
