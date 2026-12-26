@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.0] - 2026-12-26
+- **Global Far-Distance LOD & SLOD2 Visibility Upgrade:** rebuilt and verified **48 city-block LOD bundles** (**22 SLOD1** + **26 SLOD2**, `farverify ok=48/48`) plus **28 new baked `far-signs` textures** — keeping **Cash App** (daytime green `$`), **7-Eleven**, **Holiday Inn**, **Exxon**, **Marriott**, **Amazon**, **DHL**, **Kaseya Center**, **Nike**, **Nobu Miami**, **Fontainebleau**, **Loews Miami Beach**, **1 Hotel South Beach**, **Staples**, **Wells Fargo**, **Verizon**, **FPL**, and dozens more recognizable from 80m out to 350m+.
+- **Bayside Marketplace 3D & Storefront Polish:** replaced 3D `SWALLOW` → **HOLLISTER** and 3D `LEONIDA POLO CLUB` → **RALPH LAUREN** on `dn_05b_block_02_shell.zdr`, and replaced 9 Bayside/Sawgrass textures (**adidas** blade/door/poster, **Foot Locker** round blade sign & poster, **Polo Ralph Lauren** clean polo player silhouettes, **Hollister** clean glass decal, neutral normal & lightmap).
+- **Official Georgia (`Peach State`) License Plate:** replaced the green-and-white `GLORIANA` plate (`19cac8f0d85f6312`) with an authentic **Georgia — Peach State** plate.
+
 ## [2.2.1] - 2026-12-26
 - **6 Semi-Trailer & Miami Tour Bus Liveries (`mods/textures/real-miami/vehicles/`):** replaced `RAPTORADE` → **Gatorade**, `eCola` → **Coca-Cola**, `24/7` → **7-Eleven**, `Sitzpinkler` → **White Claw Hard Seltzer**, and `Bulldog Bus Tours` → **Big Bus Tours Miami** (both sides).
 - **4 New Miami Beach 3D Landmarks:** **Loews Miami Beach**, **1 Hotel South Beach**, **Pubbelly Sushi**, and **The Carillon Miami Beach**.
