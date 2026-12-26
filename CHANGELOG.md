@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.2.0] - 2026-12-26
+- **7 Downtown Miami, Brickell & Miami Beach 3D Landmark Signs:**
+  - Replaced 3D building fascia lettering on `dn_20_structure4_branding` (**MIAMI-DADE COURTHOUSE**), `dn_08_structure_01_branding` (**MIAMI TOWER**), `dn_12_structure_01_branding01` (**Deloitte.**), `dn_12_structure_01_branding03` (**MIAMI PARKING AUTHORITY**), `dn_05_plaza_sports_bar_sign_02` (**FLANIGAN'S**), `bk_02_hotel_restaurant_sign` (**NOBU MIAMI**), and `nb_13_hotel1_base_branding` (**FONTAINEBLEAU**).
+- **PortMiami 3D MAERSK Cargo Ships & MIA Airport / Cargo Interiors:**
+  - Rebuilt 4 PortMiami container ship hull drawables (`po_02c` / `po_02d`) with 3D **MAERSK** lettering and the iconic 7-pointed white star on Maersk blue.
+  - Rebranded 5 MIA airport & cargo depot textures under `mods/textures/real-miami/airport/`: **U.S. TSA Homeland Security** seal, **MIA Airport Security (TSA PreCheck / CLEAR)** banner, **DHL** cargo safety wall & bay door headers, and **UPS Air Cargo**.
+- **Homestead-Miami Speedway (6 Billboards & Track Signs):**
+  - Replaced raceway entrance gantries and giant 4096×2048 split sponsor billboards under `mods/textures/real-miami/billboards/` with official **NASCAR**, **Homestead-Miami Speedway**, **GEICO**, **Monster Energy**, **Gatorade**, **Coca-Cola**, **Goodyear**, and **Rolex** branding.
+- **Gun Shop Interior Brand Sheets (5 Multi-Panel Sheets):**
+  - Rebranded interior firearm store banners under `mods/textures/real-miami/chains/` with official **Bass Pro Shops** emblems plus **Smith & Wesson**, **Glock**, **Sig Sauer**, **Colt**, **Beretta**, **Remington**, **Springfield Armory**, **Winchester**, **Heckler & Koch (H&K)**, and **Shoot Straight Florida**.
+
 ## [2.1.2] - 2026-12-25
 - **Real Miami gyms (3D storefronts & 10 interior textures):**
   - Replaced 3D `ZENITH` lettering on the Brickell flagship exterior facade (`dn_32c_structure_01_zenith.zdr`), interior backlit lobby (`dn32c_gym_1_gfa_branding.zdr`), and hotel gym lobby (`nb15b_hot1b_gym_lobby_branding.zdr`) with official **Equinox** 3D lettering.
