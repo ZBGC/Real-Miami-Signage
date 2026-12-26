@@ -1,7 +1,7 @@
 {
  "id": "Real Miami Signs",
  "title": "Real Miami Signs",
- "version": "2.2.0",
+ "version": "2.2.1",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -46,8 +46,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1546,
-   "bytes": 1588019520
+   "count": 1550,
+   "bytes": 1589038000
   },
   {
    "id": "far",
@@ -115,8 +115,8 @@
     "mods/textures/real-miami/plates"
    ],
    "files": [],
-   "count": 223,
-   "bytes": 74964480
+   "count": 229,
+   "bytes": 85158400
   }
  ],
  "roots": [

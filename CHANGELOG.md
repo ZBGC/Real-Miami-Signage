@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.1] - 2026-12-26
+- **6 Semi-Trailer & Miami Tour Bus Liveries (`mods/textures/real-miami/vehicles/`):** replaced `RAPTORADE` → **Gatorade**, `eCola` → **Coca-Cola**, `24/7` → **7-Eleven**, `Sitzpinkler` → **White Claw Hard Seltzer**, and `Bulldog Bus Tours` → **Big Bus Tours Miami** (both sides).
+- **4 New Miami Beach 3D Landmarks:** **Loews Miami Beach**, **1 Hotel South Beach**, **Pubbelly Sushi**, and **The Carillon Miami Beach**.
+- **Cash App Downtown Tower Daytime Fix:** fixed `dn_21_building_05_branding_03` & `02_cln` daytime `COLOR0` vertex colors so Cash App displays crisp emerald green & white 24/7 instead of a purple square in daylight.
+- **Upgraded Installer:** added collapsible **Customize parts** checkboxes remembered automatically across future updates.
+
 ## [2.2.0] - 2026-12-26
 - **7 Downtown Miami, Brickell & Miami Beach 3D Landmark Signs:**
   - Replaced 3D building fascia lettering on `dn_20_structure4_branding` (**MIAMI-DADE COURTHOUSE**), `dn_08_structure_01_branding` (**MIAMI TOWER**), `dn_12_structure_01_branding01` (**Deloitte.**), `dn_12_structure_01_branding03` (**MIAMI PARKING AUTHORITY**), `dn_05_plaza_sports_bar_sign_02` (**FLANIGAN'S**), `bk_02_hotel_restaurant_sign` (**NOBU MIAMI**), and `nb_13_hotel1_base_branding` (**FONTAINEBLEAU**).
