@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.3.3] - 2026-12-28
+- **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
+
 ## [2.3.2] - 2026-12-27
 - **450 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Exxon, Mobil, Shell, Gulf, Santander, Tesla, Checkers, Arby's and many more.
 - **7-Eleven sign in Key Largo:** no bright strip next to the logo any more, and the old 24/7 lines no longer show through.
