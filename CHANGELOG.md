@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.2] - 2026-12-27
+- **450 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Exxon, Mobil, Shell, Gulf, Santander, Tesla, Checkers, Arby's and many more.
+- **7-Eleven sign in Key Largo:** no bright strip next to the logo any more, and the old 24/7 lines no longer show through.
+- **Hard Rock Stadium:** the far picture of the stadium is the game's own again, because a player saw the stadium turn black.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
 ## [2.3.1] - 2026-12-26
 - **Synced v3.2.0 Release Alignment:** updated `vise.mod.json` and `Install.bat` to `2.3.1`.
 

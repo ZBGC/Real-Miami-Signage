@@ -12,9 +12,14 @@ Part of the **Real Miami Suite**:
 - [Real-iPhone](https://github.com/ZBGC/Real-iPhone) *(the phone as an iPhone 18 Pro, with the official apps)*
 - [Real-Brands-VI](https://github.com/ZBGC/Real-Brands-VI) *(1,155 real car, gun and clothing names, real badges, jerseys and clothes)*
 
-## New in v2.1.1
+## New in v2.3.2
 
-![New in v2.1.1](docs/whats_new.jpg)
+- **450 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Exxon, Mobil, Shell, Gulf, Santander, Tesla, Checkers, Arby's and many more.
+- **7-Eleven sign in Key Largo:** no bright strip next to the logo any more, and the old 24/7 lines no longer show through.
+- **Hard Rock Stadium:** the far picture of the stadium is the game's own again, because a player saw the stadium turn black.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
+## New in v2.1.1
 
 - **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.
 - **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.
