@@ -1,7 +1,7 @@
 {
  "id": "Real Miami Signs",
  "title": "Real Miami Signs",
- "version": "2.3.3",
+ "version": "2.3.4",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -46,8 +46,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1580,
-   "bytes": 1596577712
+   "count": 1588,
+   "bytes": 1596578544
   },
   {
    "id": "far",
@@ -87,8 +87,8 @@
     "mods/textures/real-miami/transit"
    ],
    "files": [],
-   "count": 16,
-   "bytes": 30632496
+   "count": 18,
+   "bytes": 30632704
   },
   {
    "id": "police",

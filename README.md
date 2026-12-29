@@ -224,7 +224,7 @@ Sunshine State, 1963, city, county, state, FHP, Endless Summer, Everglades, Prot
 ---
 
 ## Requirements & Installation
-- GTA VI build **1.0.2.1** (offline / story mode) + **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
+- GTA VI build **1.0.2.1** (offline / story mode) + **VISE 1.2.1 or newer** is best: older versions (0.9.5 and up) run the mod, but far buildings can turn black and signs white (`vise_core.dll` + `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory** *(does NOT use ViceHook)*.
 1. Close GTA VI, extract `Real-Miami-Signage-v2.1.1.zip`, and double-click **`Install.bat`** (auto-detects VODKA and links `data\ttdb` automatically).
 2. Delete any category folder inside `<runner>\mods\textures\real-miami\` to disable that category.
 3. Restart the game after installing: road signs are read when the game starts.

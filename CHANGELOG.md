@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.4] - 2026-12-29
+- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
+- **Eight storefronts and the train** get the same list of pictures to load, so door stickers and signs should no longer stay blank.
+
 ## [2.3.3] - 2026-12-28
 - **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
 
