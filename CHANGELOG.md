@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.5] - 2026-12-30
+- **7-Eleven:** three more stores show the full sign. The corner store that only showed "2 7" is one of them.
+- **Beach gym:** the MIAMI BEACH sign was printed twice on top of each other. It is there once now.
+- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!
+- **Please update VISE to 1.2.2.** It fixes the loading of new models in Tequila Native, so signs and car badges should show up there too.
+
 ## [2.3.4] - 2026-12-29
 - **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
 - **Eight storefronts and the train** get the same list of pictures to load, so door stickers and signs should no longer stay blank.
