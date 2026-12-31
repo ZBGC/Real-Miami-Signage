@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.3.6] - 2026-12-31
+- **Real names from very far away:** the game has a third, even simpler version of each block for long distances, and it still showed the old names. 7-Eleven (the tall sign in Key Largo is one of them), Taco Bell, Raising Cane's, Popeyes, Checkers, Pollo Tropical, Domino's, Staples, Starbucks, Amazon, FPL, Nathan's and six Exxon stations now show the real ones there too. Some other places still keep the game's sign at that distance.
+- **Exxon stations:** from a distance the roofs were yellow and some had a Shell logo. They are white and red now, the same as up close.
+- **Citibank and Starbucks:** two Citibank signs no longer read "cit nk", and a Starbucks sign that was almost black is readable again.
+- **VISE:** please use 1.2.2 or newer.
+
 ## [2.3.5] - 2026-12-30
 - **7-Eleven:** three more stores show the full sign. The corner store that only showed "2 7" is one of them.
 - **Beach gym:** the MIAMI BEACH sign was printed twice on top of each other. It is there once now.
